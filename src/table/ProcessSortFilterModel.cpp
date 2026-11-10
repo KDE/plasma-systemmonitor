@@ -91,13 +91,20 @@ bool ProcessSortFilterModel::filterAcceptsRow(int sourceRow, const QModelIndex &
         return true;
     }
 
-    for (int sourceColumn : {m_nameColumn, m_commandColumn}) {
-        if (sourceColumn == -1 || !filterAcceptsColumn(sourceColumn, sourceParent)) {
-            continue;
-        }
-        const auto columnData = source->data(source->index(sourceRow, sourceColumn, sourceParent), filterRole()).toString();
-        for (auto string : m_splitFilterStrings) {
-            if (columnData.contains(string, Qt::CaseInsensitive)) {
+    for (auto string : m_splitFilterStrings) {
+        for (int sourceColumn : {m_nameColumn, m_commandColumn, m_pidColumn}) {
+            if (sourceColumn == -1 || !filterAcceptsColumn(sourceColumn, sourceParent)) {
+                continue;
+            }
+            const auto columnData = source->data(source->index(sourceRow, sourceColumn, sourceParent), filterRole());
+            if (sourceColumn == m_pidColumn) {
+                // A number matches only the process with exactly that pid
+                bool isNumber = false;
+                const auto pid = string.toLongLong(&isNumber);
+                if (isNumber && columnData.toLongLong() == pid) {
+                    return true;
+                }
+            } else if (columnData.toString().contains(string, Qt::CaseInsensitive)) {
                 return true;
             }
         }
