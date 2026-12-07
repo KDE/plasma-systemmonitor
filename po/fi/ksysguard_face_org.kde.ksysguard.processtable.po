@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-03 00:57+0000\n"
-"PO-Revision-Date: 2026-08-30 22:44+0300\n"
+"PO-Revision-Date: 2026-11-05 14:41+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -272,15 +272,15 @@ msgstr "PID %1, omistaja %2"
 #, kde-format
 msgctxt "@label %1 is the process name, %2 is the process id"
 msgid "Allow “%1” (Process ID %2) to run on:"
-msgstr ""
+msgstr "Salli prosessin ”%1” (PID %2) käynnistyä koneella:"
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:425
 #, kde-format
 msgctxt "@label"
 msgid "Allow %1 process to run on:"
 msgid_plural "Allow %1 processes to run on:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Salli %1 prosessin käynnistyä koneella:"
+msgstr[1] "Salli %1 prosessin käynnistyä koneella:"
 
 #~ msgctxt "@action"
 #~ msgid "Configure columns…"

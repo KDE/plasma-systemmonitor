@@ -1,0 +1,999 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-systemmonitor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 01:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: src/GlobalMenu.qml:16
+#, kde-format
+msgctxt "@menu"
+msgid "File"
+msgstr "Fayl"
+
+#: src/GlobalMenu.qml:19
+#, kde-format
+msgctxt "@menu-action"
+msgid "Add New Page…"
+msgstr "Yangi sahifa qöşiş…"
+
+#: src/GlobalMenu.qml:25
+#, kde-format
+msgctxt "@menu-action"
+msgid "Import Page…"
+msgstr "Sahifani import qiliş…"
+
+#: src/GlobalMenu.qml:31
+#, kde-format
+msgctxt "@menu-action"
+msgid "Export Current Page…"
+msgstr "Joriy sahifani eksport qiliş…"
+
+#: src/GlobalMenu.qml:38
+#, kde-format
+msgctxt "@menu-action"
+msgid "Get New Pages…"
+msgstr "Yangi sahifalarni oliş…"
+
+#: src/GlobalMenu.qml:55
+#, kde-format
+msgctxt "@menu-action"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: src/GlobalMenu.qml:63
+#, kde-format
+msgctxt "@menu"
+msgid "View"
+msgstr "Köriniş"
+
+#: src/GlobalMenu.qml:66
+#, kde-format
+msgctxt "@menu-action"
+msgid "Expand Sidebar"
+msgstr "Yon panelni kengaytiriş"
+
+#: src/GlobalMenu.qml:66
+#, kde-format
+msgctxt "@menu-action"
+msgid "Collapse Sidebar"
+msgstr "Yon panelni yiğiş"
+
+#: src/GlobalMenu.qml:73
+#, kde-format
+msgctxt "@menu"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: src/GlobalMenu.qml:76
+#, kde-format
+msgctxt "@menu-action"
+msgid "Edit or Remove Pages…"
+msgstr "Sahifalarni tahrirlaş yoki öçiriş…"
+
+#: src/GlobalMenu.qml:83
+#, kde-format
+msgctxt "@menu"
+msgid "Help"
+msgstr "Yordam"
+
+#: src/GlobalMenu.qml:86
+#, kde-format
+msgctxt "@menu-action"
+msgid "Report Bug…"
+msgstr "Xato haqida xabar beriş…"
+
+#: src/GlobalMenu.qml:92
+#, kde-format
+msgctxt "@menu-action"
+msgid "About System Monitor"
+msgstr "Tizim monitoringi haqida"
+
+#: src/main.cpp:61
+#, kde-format
+msgid "System Monitor"
+msgstr "Tizim monitori"
+
+#: src/main.cpp:63
+#, kde-format
+msgid "An application for monitoring system resources"
+msgstr "Tizim resurslarini kuzatiş uçun dastur"
+
+#: src/main.cpp:65
+#, kde-format
+msgid "© 2025 Plasma Development Team"
+msgstr "© 2025 Plasma işlab çiquvçilar jamoasi"
+
+#: src/main.cpp:71
+#, kde-format
+msgid "Arjen Hiemstra"
+msgstr "Arjen Hiemstra"
+
+#: src/main.cpp:71 src/main.cpp:74 src/main.cpp:76 src/main.cpp:77
+#, kde-format
+msgid "Development"
+msgstr "Dasturlaş"
+
+#: src/main.cpp:72
+#, kde-format
+msgid "Uri Herrera"
+msgstr "Uri Herrera"
+
+#: src/main.cpp:72
+#, kde-format
+msgid "Design"
+msgstr "Dizayn"
+
+#: src/main.cpp:73
+#, kde-format
+msgid "Nate Graham"
+msgstr "Nate Graham"
+
+#: src/main.cpp:73 src/main.cpp:75
+#, kde-format
+msgid "Design and Quality Assurance"
+msgstr "Dizayn va sifat nazorati"
+
+#: src/main.cpp:74
+#, kde-format
+msgid "David Redondo"
+msgstr "David Redondo"
+
+#: src/main.cpp:75
+#, kde-format
+msgid "Noah Davis"
+msgstr "Noah Davis"
+
+#: src/main.cpp:76
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: src/main.cpp:77
+#, kde-format
+msgid "David Edmundson"
+msgstr "David Edmundson"
+
+#: src/main.cpp:79
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: src/main.cpp:79
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/Main.qml:88
+#, kde-format
+msgctxt "@action"
+msgid "Tools"
+msgstr "Asboblar"
+
+#: src/Main.qml:93
+#, kde-format
+msgctxt "@action"
+msgid "Add New Page…"
+msgstr "Yangi sahifa qöşiş…"
+
+#: src/Main.qml:100
+#, kde-format
+msgctxt "@action"
+msgid "Edit or Remove Pages…"
+msgstr "Sahifalarni tahrirlaş yoki öçiriş…"
+
+#: src/Main.qml:106
+#, kde-format
+msgctxt "@action"
+msgid "Export Current Page…"
+msgstr "Joriy sahifani eksport qiliş…"
+
+#: src/Main.qml:114
+#, kde-format
+msgctxt "@action"
+msgid "Import Page…"
+msgstr "Sahifani import qiliş…"
+
+#: src/Main.qml:120
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Get New Pages…"
+msgstr "Yangi sahifalarni oliş…"
+
+#: src/Main.qml:137
+#, kde-format
+msgctxt "@action"
+msgid "Expand Sidebar"
+msgstr "Yon panelni kengaytiriş"
+
+#: src/Main.qml:137
+#, kde-format
+msgctxt "@action"
+msgid "Collapse Sidebar"
+msgstr "Yon panelni yiğiş"
+
+#: src/Main.qml:147
+#, kde-format
+msgctxt "@action"
+msgid "Report Bug…"
+msgstr "Xato haqida xabar beriş…"
+
+#: src/Main.qml:153
+#, kde-format
+msgctxt "@action"
+msgid "About System Monitor"
+msgstr "Tizim monitoringi haqida"
+
+#: src/Main.qml:160
+#, kde-format
+msgctxt "@action"
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: src/Main.qml:266
+#, kde-format
+msgctxt "@window:title"
+msgid "Add New Page"
+msgstr "Yangi sahifa qöşiş"
+
+#: src/Main.qml:287
+#, kde-format
+msgctxt "@window:title"
+msgid "Edit Pages"
+msgstr "Sahifalarni tahrirlaş"
+
+#: src/Main.qml:310
+#, kde-format
+msgctxt "@title:window %1 is the name of the page that is being exported"
+msgid "Export %1"
+msgstr "%1 ni eksport qiliş"
+
+#: src/Main.qml:312 src/Main.qml:322
+#, kde-format
+msgctxt "Name filter in file dialog"
+msgid "System Monitor page (*.page)"
+msgstr "Tizim monitoringi sahifasi (*.page)"
+
+#: src/Main.qml:320
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Page"
+msgstr "Sahifani import qiliş"
+
+#: src/Main.qml:346
+#, kde-format
+msgid ""
+"System Monitor has fallen back to software rendering because hardware "
+"acceleration is not available, and visual glitches may appear. Please check "
+"your graphics drivers."
+msgstr ""
+"Uskunaviy tezlaştiriş mavjud bölmaganligi sababli Tizim monitoringi dasturiy "
+"renderlaş rejimiga ötdi va vizual xatoliklar paydo bölişi mumkin. Iltimos, "
+"grafik drayverlaringizni tekşiring."
+
+#: src/page/ColumnControl.qml:117
+#, kde-format
+msgctxt "@action"
+msgid "Add Section"
+msgstr "Bölim qöşiş"
+
+#: src/page/ColumnControl.qml:121
+#, kde-format
+msgctxt "@action"
+msgid "Add Separator"
+msgstr "Ajratgiç qöşiş"
+
+#: src/page/ColumnControl.qml:130
+#, kde-format
+msgctxt "@action"
+msgid "Show Background"
+msgstr "Fonni körsatiş"
+
+#: src/page/ColumnControl.qml:137
+#, kde-format
+msgctxt "@action"
+msgid "Remove Background Margins"
+msgstr "Fon hoşiyalarini olib taşlaş"
+
+#: src/page/EditablePage.qml:122
+#, kde-format
+msgctxt "@action"
+msgid "Edit Page"
+msgstr "Sahifani tahrirlaş"
+
+#: src/page/EditablePage.qml:132
+#, kde-format
+msgctxt "@action"
+msgid "Save Changes"
+msgstr "Özgarişlarni saqlaş"
+
+#: src/page/EditablePage.qml:142
+#, kde-format
+msgctxt "@action"
+msgid "Discard Changes"
+msgstr "Özgartirişlarni rad etiş"
+
+#: src/page/EditablePage.qml:153
+#, kde-format
+msgctxt "@action"
+msgid "Configure Page…"
+msgstr "Sahifani sozlaş…"
+
+#: src/page/EditablePage.qml:162
+#, kde-format
+msgctxt "@action"
+msgid "Add Row"
+msgstr "Qator qöşiş"
+
+#: src/page/EditablePage.qml:171
+#, kde-format
+msgctxt "@action"
+msgid "Add Title"
+msgstr "Sarlavha qöşiş"
+
+#: src/page/EditablePage.qml:184
+#, kde-format
+msgctxt "@title:window %1 is page title"
+msgid "Configure Page \"%1\""
+msgstr "\"%1\" sahifasini sozlaş"
+
+#: src/page/EditablePage.qml:186
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/page/EditorToolBar.qml:36
+#, kde-format
+msgctxt "@action"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/page/EditorToolBar.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/page/FaceConfigurationPage.qml:25
+#, kde-format
+msgctxt "@title:window %1 is face name"
+msgid "Configure %1"
+msgstr "%1 moslamasi"
+
+#: src/page/FaceConfigurationPage.qml:32
+#, kde-format
+msgctxt "@action"
+msgid "Close"
+msgstr "Yopiş"
+
+#: src/page/FaceConfigurationPage.qml:39
+#, kde-format
+msgctxt "@action"
+msgid "Load Preset…"
+msgstr "Oldindan sozlamani yuklaş…"
+
+#: src/page/FaceConfigurationPage.qml:45
+#, kde-format
+msgctxt "@action"
+msgid "Get New Presets…"
+msgstr "Yangi oldindan sozlamalarni oliş…"
+
+#: src/page/FaceConfigurationPage.qml:56
+#, kde-format
+msgctxt "@action"
+msgid "Save Settings as Preset"
+msgstr "Sozlamalarni oldindan sozlama sifatida saqlaş"
+
+#: src/page/FaceConfigurationPage.qml:60
+#, kde-format
+msgctxt "@info:status %1 is preset name"
+msgid "Saved settings as preset %1."
+msgstr "Sozlamalar %1 oldindan sozlamasi sifatida saqlandi."
+
+#: src/page/FaceConfigurationPage.qml:66 src/page/PageContents.qml:358
+#, kde-format
+msgctxt "@action"
+msgid "Add Chart as Desktop Widget"
+msgstr "Diagrammani iş stoli vidjeti sifatida qöşiş"
+
+#: src/page/FaceConfigurationPage.qml:81
+#, kde-format
+msgctxt "@action"
+msgid "Get New Display Styles…"
+msgstr "Yangi körsatiş uslublarini oliş…"
+
+#: src/page/FaceConfigurationPage.qml:104
+#, kde-format
+msgctxt "@info:status %1 is preset name"
+msgid "Loaded preset %1."
+msgstr "%1 oldindan sozlamasi yuklandi."
+
+#: src/page/FaceConfigurationPage.qml:121
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: src/page/FaceConfigurationPage.qml:127
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Title"
+msgstr "Sarlavhani körsatiş"
+
+#: src/page/FaceConfigurationPage.qml:145
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Display Style"
+msgstr "Körsatiş uslubi"
+
+#: src/page/FaceConfigurationPage.qml:173
+#, kde-format
+msgctxt "@label"
+msgid "Minimum time between updates:"
+msgstr "Yangilanişlar orasidagi minimal vaqt:"
+
+#: src/page/FaceConfigurationPage.qml:190
+#, kde-format
+msgid "No Limit"
+msgstr "Çeklovsiz"
+
+#. i18ndp doesn't handle floats :(
+#: src/page/FaceConfigurationPage.qml:194
+#, kde-format
+msgid "1 second"
+msgstr "1 soniya"
+
+#: src/page/FaceConfigurationPage.qml:196
+#, kde-format
+msgid "%1 seconds"
+msgstr "%1 soniya"
+
+#: src/page/FacesModel.cpp:46
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Chart"
+msgstr "Diagramma yöq"
+
+#: src/page/LoadPresetDialog.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Load Preset"
+msgstr "Oldindan sozlamani yuklaş"
+
+#: src/page/LoadPresetDialog.qml:38
+#, kde-format
+msgctxt "@action:button"
+msgid "Load"
+msgstr "Yuklaş"
+
+#: src/page/MissingSensorsDialog.qml:23
+#, kde-format
+msgctxt "@title"
+msgid "Replace Missing Sensors"
+msgstr "Yetişmayotgan datçiklarni almaştiriş"
+
+#: src/page/MoveButton.qml:23
+#, kde-format
+msgctxt "@action"
+msgid "Move"
+msgstr "Köçiriş"
+
+#: src/page/PageContents.qml:108 src/page/PageEditor.qml:141
+#, kde-format
+msgid "This page is missing some sensors and will not display correctly."
+msgstr "Uşbu sahifada baʼzi datçiklar yetişmaydi va u töğri körinmaydi."
+
+#: src/page/PageContents.qml:113 src/page/PageEditor.qml:145
+#, kde-format
+msgctxt "@action:button"
+msgid "Fix…"
+msgstr "Tuzatiş…"
+
+#: src/page/PageContents.qml:125
+#, kde-format
+msgid ""
+"A new version of this page was installed, but you made changes to this page. "
+"The changes have been copied to %1 (Old Version)."
+msgstr ""
+"Uşbu sahifaning yangi versiyasi örnatildi, ammo siz unga özgarişlar "
+"kiritgansiz. Özgarişlar %1 (Eski versiya) ga nusxalandi."
+
+#: src/page/PageContents.qml:126
+#, kde-format
+msgid ""
+"A new version of this page was installed, but you made changes to this page. "
+"Would you like to keep your changes or discard your changes and use the new "
+"version of the page?"
+msgstr ""
+"Uşbu sahifaning yangi versiyasi örnatildi, ammo siz unga özgarişlar "
+"kiritgansiz. Özgarişlaringizni saqlab qolmoqçimisiz yoki ularni bekor qilib "
+"sahifaning yangi versiyasidan foydalanasizmi?"
+
+#: src/page/PageContents.qml:134
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep Changes"
+msgstr "Özgarişlarni saqlab qoliş"
+
+#: src/page/PageContents.qml:140
+#, kde-format
+msgctxt "@action:button"
+msgid "Discard Changes"
+msgstr "Özgartirişlarni rad etiş"
+
+#: src/page/PageDialog.qml:21
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/page/PageDialog.qml:24
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "New Page"
+msgstr "Yangi sahifa"
+
+#: src/page/PageDialog.qml:85
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: src/page/PageDialog.qml:96
+#, kde-format
+msgctxt "@info:status"
+msgid "Name cannot be empty."
+msgstr "Nom böş bölişi mumkin emas."
+
+#: src/page/PageDialog.qml:100
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Icon:"
+msgstr "Belgi:"
+
+#: src/page/PageDialog.qml:105
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Page Margins:"
+msgstr "Sahifa hoşiyalari:"
+
+#: src/page/PageDialog.qml:118
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "None"
+msgstr "Yöq"
+
+#: src/page/PageDialog.qml:119
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Small"
+msgstr "Kiçik"
+
+#: src/page/PageDialog.qml:120
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Large"
+msgstr "Katta"
+
+#: src/page/PageDialog.qml:129
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Use Actions From:"
+msgstr "Amallarni quyidagidan oliş:"
+
+#: src/page/PageDialog.qml:147
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Load this page:"
+msgstr "Bu sahifani yuklaş:"
+
+#: src/page/PageDialog.qml:160
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "When needed"
+msgstr "Kerak bölganda"
+
+#: src/page/PageDialog.qml:161
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "During application startup"
+msgstr "Ilova işga tuşiş vaqtida"
+
+#: src/page/PageEditor.qml:191
+#, kde-format
+msgid "New Title"
+msgstr "Yangi sarlavha"
+
+#: src/page/PageSortDialog.qml:97
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show Page"
+msgstr "Sahifani körsatiş"
+
+#: src/page/PageSortDialog.qml:98
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide Page"
+msgstr "Sahifani yaşiriş"
+
+#: src/page/PageSortDialog.qml:142
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Do not reset the page"
+msgstr "Sahifani dastlabki holatga qaytarmaslik"
+
+#: src/page/PageSortDialog.qml:146
+#, kde-format
+msgctxt "@item:intable"
+msgid "The page will be reset to its default state"
+msgstr "Sahifa özining standart holatiga qaytariladi"
+
+#: src/page/PageSortDialog.qml:155
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset the page to its default state"
+msgstr "Sahifani standart holatiga qaytariş"
+
+#: src/page/PageSortDialog.qml:164
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Do not remove this page"
+msgstr "Bu sahifani öçirmaslik"
+
+#: src/page/PageSortDialog.qml:168
+#, kde-format
+msgctxt "@item:intable"
+msgid "The page will be removed"
+msgstr "Sahifa olib taşlanadi"
+
+#: src/page/PageSortDialog.qml:177
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove this page"
+msgstr "Bu sahifani olib taşlaş"
+
+#: src/page/PageSortDialog.qml:195
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Start with:"
+msgstr "Bilan boşlaş:"
+
+#: src/page/PageSortDialog.qml:204
+#, kde-format
+msgid "Last Visited Page"
+msgstr "Oxirgi körilgan sahifa"
+
+#: src/page/RowControl.qml:127
+#, kde-format
+msgctxt "@action"
+msgid "Add Column"
+msgstr "Ustun qöşiş"
+
+#: src/page/RowControl.qml:136
+#, kde-format
+msgctxt "@action"
+msgid "Height"
+msgstr "Balandlik"
+
+#: src/page/RowControl.qml:140
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Balanced"
+msgstr "Muvozanatli"
+
+#: src/page/RowControl.qml:141
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Try and use the same height across different rows."
+msgstr "Turli qatorlarda bir xil balandlikdan foydalanişga harakat qiling."
+
+#: src/page/RowControl.qml:149
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Minimum"
+msgstr "Minimal"
+
+#: src/page/RowControl.qml:150
+#, kde-format
+msgctxt "@info:tooltop"
+msgid "Use the minimum amount of height needed to display contents correctly."
+msgstr ""
+"Tarkibni töğri körsatiş uçun zarur bölgan minimal balandlikdan foydalaning."
+
+#: src/page/RowControl.qml:158
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Maximum"
+msgstr "Maksimal"
+
+#: src/page/RowControl.qml:159
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Try to use as much height as possible."
+msgstr "Iloji boriça köproq balandlikdan foydalanişga harakat qiling."
+
+#: src/page/RowControl.qml:167
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Half Page Height"
+msgstr "Yarim sahifa balandligi"
+
+#: src/page/RowControl.qml:168
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Use half the height of the page."
+msgstr "Sahifa balandligining yarmidan foydalaning."
+
+#: src/table/AffinityDialog.qml:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Set Affinity"
+msgstr "Muvofiqlikni (affinity) örnatiş"
+
+#: src/table/AffinityDialog.qml:90
+#, kde-format
+msgctxt "@option:check CPU core number"
+msgid "CPU %1"
+msgstr "CPU %1"
+
+#: src/table/AffinityDialog.qml:126
+#, kde-format
+msgctxt "@action:button"
+msgid "Select All"
+msgstr "Hammasini tanlaş"
+
+#: src/table/AffinityDialog.qml:138
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All"
+msgstr "Hammasini tozalaş"
+
+#: src/table/AffinityDialog.qml:146
+#, kde-format
+msgctxt "@action:button"
+msgid "Invert"
+msgstr "Teskari qiliş"
+
+#: src/table/ColumnConfigurationDialog.qml:48
+#, kde-format
+msgctxt "@window:title"
+msgid "Configure Columns"
+msgstr "Ustunlarni sozlaş"
+
+#: src/table/ColumnConfigurationDialog.qml:128
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Enabled Columns"
+msgstr "Yoqilgan ustunlar"
+
+#: src/table/ColumnConfigurationDialog.qml:128
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Disabled Columns"
+msgstr "Öçirilgan ustunlar"
+
+#: src/table/ColumnConfigurationDialog.qml:262
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Hidden"
+msgstr "Yaşirin"
+
+#: src/table/ColumnConfigurationDialog.qml:263
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Text Only"
+msgstr "Faqat matn"
+
+#: src/table/ColumnConfigurationDialog.qml:267
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Line Chart"
+msgstr "Çiziqli diagramma"
+
+#: src/table/ColumnConfigurationDialog.qml:271
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Text Only (Scaled to 100%)"
+msgstr "Faqat matn (100% ga masştablangan)"
+
+#: src/table/ColumnConfigurationDialog.qml:272
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Line Chart (Scaled to 100%)"
+msgstr "Çiziqli diagramma (100% ga masştablangan)"
+
+#: src/table/ColumnConfigurationDialog.qml:309
+#, kde-format
+msgctxt "@info"
+msgid "No columns matched the search"
+msgstr "Qidiruvga mos keladigan ustunlar topilmadi"
+
+#: src/table/KillDialog.qml:83
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "Qayta söramaslik"
+
+#: src/table/ReniceDialog.qml:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Set Priority"
+msgstr "Ustuvorlikni belgilaş"
+
+#: src/table/ReniceDialog.qml:57
+#, kde-format
+msgctxt "@title:group"
+msgid "CPU Scheduler"
+msgstr "CPU rejalaştiruvçisi"
+
+#: src/table/ReniceDialog.qml:83
+#, kde-format
+msgctxt "@option:radio for process scheduler mode"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: src/table/ReniceDialog.qml:84
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid ""
+"The standard time-sharing scheduler for processes without special "
+"requirements."
+msgstr ""
+"Maxsus talablarsiz jarayonlar uçun standart vaqt taqsimoti rejalaştiruvçisi."
+
+#: src/table/ReniceDialog.qml:89
+#, kde-format
+msgctxt "@option:radio for process scheduler mode"
+msgid "Batch"
+msgstr "Töplam (Batch)"
+
+#: src/table/ReniceDialog.qml:90
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid ""
+"Process is mildly disfavored in scheduling decisions, for CPU-intensive non-"
+"interactive processes."
+msgstr ""
+"CPU-ni köp talab qiladigan nointeraktiv jarayonlar uçun rejalaştirişda "
+"jarayonga biroz kamroq ustunlik beriladi."
+
+#: src/table/ReniceDialog.qml:95
+#, kde-format
+msgctxt "@option:radio for process scheduler mode"
+msgid "Round robin"
+msgstr "Round-robin (navbatma-navbat)"
+
+#: src/table/ReniceDialog.qml:96
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid "Process will run whenever runnable, with timeslicing."
+msgstr ""
+"Jarayon vaqt bölaklari bilan işga tayyor bölgan istalgan paytda bajariladi."
+
+#: src/table/ReniceDialog.qml:101
+#, kde-format
+msgctxt "@option:radio for process scheduler mode"
+msgid "FIFO"
+msgstr "FIFO"
+
+#: src/table/ReniceDialog.qml:102
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid "Process will run whenever runnable, with no timeslicing."
+msgstr ""
+"Jarayon vaqt bölaklarisiz işga tayyor bölgan istalgan paytda bajariladi."
+
+#: src/table/ReniceDialog.qml:120
+#, kde-format
+msgctxt "@title:group"
+msgid "I/O Scheduler"
+msgstr "I/O rejalaştiruvçisi"
+
+#: src/table/ReniceDialog.qml:146
+#, kde-format
+msgctxt "@option:radio for I/O scheduler mode"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: src/table/ReniceDialog.qml:147
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid "Process' priority is based on the CPU priority."
+msgstr "Jarayon prioriteti CPU prioritetiga asoslanadi."
+
+#: src/table/ReniceDialog.qml:152
+#, kde-format
+msgctxt "@option:radio for I/O scheduler mode"
+msgid "Idle"
+msgstr "Kutiş rejimida"
+
+#: src/table/ReniceDialog.qml:153
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid ""
+"Process can only use the hard disk when no other process has used it very "
+"recently."
+msgstr ""
+"Jarayon qattiq diskdan faqatgina boşqa heç bir jarayon undan yaqinda "
+"foydalanmagan bölsa foydalana oladi."
+
+#: src/table/ReniceDialog.qml:158
+#, kde-format
+msgctxt "@option:radio for I/O scheduler mode"
+msgid "Best Effort"
+msgstr "Eng yaxşi uriniş (Best Effort)"
+
+#: src/table/ReniceDialog.qml:159
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid "Process is given higher priority to access the hard disk than normal."
+msgstr ""
+"Jarayonga qattiq diskka kiriş uçun odatdagidan yuqoriroq prioritet beriladi."
+
+#: src/table/ReniceDialog.qml:164
+#, kde-format
+msgctxt "@option:radio for I/O scheduler mode"
+msgid "Real Time"
+msgstr "Haqiqiy vaqt (Real Time)"
+
+#: src/table/ReniceDialog.qml:165
+#, kde-format
+msgctxt "@info:tooltip from ContextualHelpButton"
+msgid ""
+"Process gets immediate access to the hard disk whenever needed, regardless "
+"of what else is going on."
+msgstr ""
+"Jarayon nima bölayotganidan qatʼi nazar, kerak bölganda qattiq diskka darhol "
+"kiriş imkoniga ega böladi."
+
+#: src/table/ReniceDialog.qml:211
+#, kde-format
+msgctxt "Lower process priority"
+msgid "Low priority"
+msgstr "Past ustuvorlik"
+
+#: src/table/ReniceDialog.qml:218
+#, kde-format
+msgctxt "Higher process priority"
+msgid "High priority"
+msgstr "Yuqori ustuvorlik"
+
+#: src/table/ReniceDialog.qml:268
+#, kde-format
+msgctxt "Lower I/O priority"
+msgid "Low priority"
+msgstr "Past ustuvorlik"
+
+#: src/table/ReniceDialog.qml:275
+#, kde-format
+msgctxt "Higher I/O priority"
+msgid "High priority"
+msgstr "Yuqori ustuvorlik"
+
+#: src/ToolsModel.cpp:37
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Kill a Window…"
+msgstr "Oynani majburiy yopiş…"
+
+#: src/ToolsModel.cpp:115
+#, kde-format
+msgctxt "@action:inmenu %1 is application name"
+msgid "Launch %1"
+msgstr "%1 ni işga tuşiriş"
