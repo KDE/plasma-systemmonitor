@@ -72,6 +72,7 @@ Title[sv]=Historik (gammal version)
 Title[tr]=Geçmiş (Eski Sürüm)
 Title[ug]=تارىخ (كونا نەشرى)
 Title[uk]=Журнал (стара версія)
+Title[uz]=Tarix (eski versiya)
 Title[zh_CN]=历史记录 (旧版)
 Title[zh_TW]=歷史（舊版）
 
@@ -132,6 +133,7 @@ Title[ta]=சீபியூ
 Title[tr]=CPU
 Title[ug]=CPU
 Title[uk]=Процесор
+Title[uz]=Protsessor
 Title[zh_CN]=CPU
 Title[zh_TW]=CPU
 
@@ -190,6 +192,7 @@ Title[sv]=falskt
 Title[tr]=yanlış
 Title[ug]=يالغان
 Title[uk]=false
+Title[uz]=notöğri (false)
 Title[zh_CN]=否
 Title[zh_TW]=false
 
@@ -260,6 +263,7 @@ Title[ta]=நினைவகம்
 Title[tr]=Bellek
 Title[ug]=ئەسلەك
 Title[uk]=Пам'ять
+Title[uz]=Xotira
 Title[zh_CN]=内存
 Title[zh_TW]=記憶體
 
@@ -318,6 +322,7 @@ Title[sv]=falskt
 Title[tr]=yanlış
 Title[ug]=يالغان
 Title[uk]=false
+Title[uz]=notöğri (false)
 Title[zh_CN]=否
 Title[zh_TW]=false
 
@@ -388,6 +393,7 @@ Title[ta]=பிணையம்
 Title[tr]=Ağ
 Title[ug]=تور
 Title[uk]=Мережа
+Title[uz]=Tarmoq
 Title[zh_CN]=网络
 Title[zh_TW]=網路
 
@@ -446,6 +452,7 @@ Title[sv]=falskt
 Title[tr]=yanlış
 Title[ug]=يالغان
 Title[uk]=false
+Title[uz]=notöğri (false)
 Title[zh_CN]=否
 Title[zh_TW]=false
 

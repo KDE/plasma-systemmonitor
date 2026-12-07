@@ -56,6 +56,7 @@ Title[ta]=பிணையங்கள்
 Title[tr]=Ağlar
 Title[ug]=تور
 Title[uk]=Мережі
+Title[uz]=Tarmoqlar
 Title[zh_CN]=网络
 Title[zh_TW]=網路
 
@@ -121,6 +122,7 @@ Title[ta]=சீபியூ
 Title[tr]=CPU
 Title[ug]=CPU
 Title[uk]=Процесор
+Title[uz]=Protsessor
 Title[zh_CN]=CPU
 Title[zh_TW]=CPU
 
@@ -174,6 +176,7 @@ Title[sv]=Grafikprocessor
 Title[tr]=GPU
 Title[ug]=GPU
 Title[uk]=ГП
+Title[uz]=GPU
 Title[zh_CN]=GPU
 Title[zh_TW]=GPU
 
@@ -239,6 +242,7 @@ Title[ta]=நினைவகம்
 Title[tr]=Bellek
 Title[ug]=ئەسلەك
 Title[uk]=Пам'ять
+Title[uz]=Xotira
 Title[zh_CN]=内存
 Title[zh_TW]=記憶體
 
@@ -292,6 +296,7 @@ Title[sv]=Diskar
 Title[tr]=Diskler
 Title[ug]=دىسكا
 Title[uk]=Диски
+Title[uz]=Disklar
 Title[zh_CN]=磁盘
 Title[zh_TW]=硬碟
 
@@ -354,6 +359,7 @@ Title[ta]=செயலிகள்
 Title[tr]=Uygulamalar
 Title[ug]=پىروگرامما
 Title[uk]=Програми
+Title[uz]=Ilovalar
 Title[zh_CN]=应用程序
 Title[zh_TW]=應用程式
 
@@ -403,6 +409,7 @@ Title[sv]=Växling
 Title[tr]=Takas
 Title[ug]=ئالماشتۇر
 Title[uk]=Резервна пам'ять
+Title[uz]=Svop (Swap)
 Title[zh_CN]=交换空间
 Title[zh_TW]=Swap
 
@@ -472,6 +479,7 @@ Title[ta]=மேற்பார்வை
 Title[tr]=Genel Görünüm
 Title[ug]=ئىخچام كۆرۈنۈش
 Title[uk]=Огляд
+Title[uz]=Umumiy köriniş
 Title[zh_CN]=系统概览
 Title[zh_TW]=總覽
 
