@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-10-23 13:57+0300\n"
+"PO-Revision-Date: 2026-11-29 14:57+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -994,10 +994,10 @@ msgid "High priority"
 msgstr "Υψηλή προτεραιότητα"
 
 #: src/ToolsModel.cpp:37
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Kill a Window…"
-msgstr "Τερματισμός παραθύρου…"
+msgstr "Αναγκαστικός τερματισμός παραθύρου…"
 
 #: src/ToolsModel.cpp:115
 #, kde-format

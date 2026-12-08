@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-03 00:57+0000\n"
-"PO-Revision-Date: 2026-10-23 13:56+0300\n"
+"PO-Revision-Date: 2026-11-29 14:52+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -101,10 +101,10 @@ msgid "Quit Application"
 msgstr "Τερματισμός εφαρμογής"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:61
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Show Details Sidebar"
-msgstr "Εμφάνιση πλαινής μπάρας λεπτομερειών"
+msgstr "Εμφάνιση πλευρικής μπάρας λεπτομερειών"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:69
 #, kde-format
@@ -143,28 +143,28 @@ msgid "Continue (CONT)"
 msgstr "Συνέχεια (CONT)"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:233
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Send Signal"
 msgid "Hangup (HUP)"
 msgstr "Αποσύνδεση (HUP)"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:237
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Send Signal"
 msgid "Interrupt (INT)"
 msgstr "Διακοπή (INT)"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:241
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Send Signal"
 msgid "Terminate (TERM)"
 msgstr "Τερματισμός (TERM)"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:245
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Send Signal"
 msgid "Kill (KILL)"
-msgstr "Θανάτωση (KILL)"
+msgstr "Αναγκαστικός τερματισμός (KILL)"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:249
 #, kde-format
@@ -255,12 +255,12 @@ msgstr[1] "%1 Διεργασιών"
 #, kde-format
 msgctxt "@label %1 is the application name"
 msgid "Allow “%1” to run on:"
-msgstr ""
+msgstr "Να επιτρέπεται η εκτέλεση της εφαρμογής «%1» στους εξής επεξεργαστές:"
 
 #: src/faces/applicationstable/contents/ui/FullRepresentation.qml:398
 #, kde-format
 msgctxt "@label"
 msgid "Allow %1 application to run on:"
 msgid_plural "Allow %1 applications to run on:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Να επιτρέπεται η εκτέλεση %1 εφαρμογής στους εξής επεξεργαστές:"
+msgstr[1] "Να επιτρέπεται η εκτέλεση %1 εφαρμογών στους εξής επεξεργαστές:"
