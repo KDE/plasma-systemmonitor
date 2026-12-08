@@ -114,7 +114,7 @@ QModelIndex PageSortModel::parent(const QModelIndex &child) const
 
 QModelIndex PageSortModel::mapFromSource(const QModelIndex &sourceIndex) const
 {
-    if (!checkIndex(sourceIndex, CheckIndexOption::IndexIsValid | CheckIndexOption::ParentIsInvalid)) {
+    if (!sourceModel() || !sourceModel()->checkIndex(sourceIndex, CheckIndexOption::IndexIsValid | CheckIndexOption::ParentIsInvalid)) {
         return QModelIndex();
     }
     const int row = m_rowMapping.indexOf(sourceIndex.row());
