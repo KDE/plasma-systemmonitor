@@ -65,6 +65,10 @@ bool PageSortModel::setData(const QModelIndex &index, const QVariant &value, int
 
 void PageSortModel::setSourceModel(QAbstractItemModel *newSourceModel)
 {
+    if (sourceModel()) {
+        sourceModel()->disconnect(this);
+    }
+
     beginResetModel();
     m_rowMapping.clear();
     m_hiddenProxy.clear();
@@ -75,6 +79,23 @@ void PageSortModel::setSourceModel(QAbstractItemModel *newSourceModel)
             m_hiddenProxy.append(newSourceModel->index(i, 0).data(PagesModel::HiddenRole).toBool());
             m_removeFiles.append(false);
         }
+
+        connect(newSourceModel,
+                &QAbstractItemModel::dataChanged,
+                this,
+                [this](const QModelIndex &topLeft, const QModelIndex &bottomRight, const QList<int> &roles) {
+                    if (!topLeft.isValid() || !bottomRight.isValid() || topLeft.parent().isValid() || bottomRight.parent().isValid()) {
+                        return;
+                    }
+
+                    for (int row = topLeft.row(); row <= bottomRight.row(); ++row) {
+                        const QModelIndex sourceIndex = sourceModel()->index(row, 0);
+                        const QModelIndex proxyIndex = mapFromSource(sourceIndex);
+                        if (proxyIndex.isValid()) {
+                            Q_EMIT dataChanged(proxyIndex, proxyIndex, roles);
+                        }
+                    }
+                });
     }
     QAbstractProxyModel::setSourceModel(newSourceModel);
     endResetModel();
