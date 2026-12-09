@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 03:41+0000\n"
-"PO-Revision-Date: 2026-10-23 13:57+0300\n"
+"PO-Revision-Date: 2026-11-29 14:57+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -18,965 +18,991 @@ msgstr ""
 "X-Generator: Lokalize 25.12.3\n"
 
 #: src/GlobalMenu.qml:16
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu"
 msgid "File"
-msgstr ""
+msgstr "Αρχείο"
 
 #: src/GlobalMenu.qml:19
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Add New Page…"
-msgstr ""
+msgstr "Προσθήκη νέας σελίδας…"
 
 #: src/GlobalMenu.qml:25
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Import Page…"
-msgstr ""
+msgstr "Εισαγωγή σελίδας…"
 
 #: src/GlobalMenu.qml:31
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Export Current Page…"
-msgstr ""
+msgstr "Εξαγωγή τρέχουσας σελίδας…"
 
 #: src/GlobalMenu.qml:38
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Get New Pages…"
-msgstr ""
+msgstr "Λήψη νέων σελίδων…"
 
 #: src/GlobalMenu.qml:55
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Quit"
-msgstr ""
+msgstr "Έξοδος"
 
 #: src/GlobalMenu.qml:63
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu"
 msgid "View"
-msgstr ""
+msgstr "Προβολή"
 
 #: src/GlobalMenu.qml:66
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Expand Sidebar"
-msgstr ""
+msgstr "Ανάπτυξη πλευρικής μπάρας"
 
 #: src/GlobalMenu.qml:66
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Collapse Sidebar"
-msgstr ""
+msgstr "Σύμπτυξη πλευρικής μπάρας"
 
 #: src/GlobalMenu.qml:73
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu"
 msgid "Settings"
-msgstr ""
+msgstr "Ρυθμίσεις"
 
 #: src/GlobalMenu.qml:76
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Edit or Remove Pages…"
-msgstr ""
+msgstr "Επεξεργασία ή αφαίρεση σελίδων…"
 
 #: src/GlobalMenu.qml:83
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu"
 msgid "Help"
-msgstr ""
+msgstr "Βοήθεια"
 
 #: src/GlobalMenu.qml:86
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "Report Bug…"
-msgstr ""
+msgstr "Αναφορά σφάλματος…"
 
 #: src/GlobalMenu.qml:92
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@menu-action"
 msgid "About System Monitor"
-msgstr ""
+msgstr "Σχετικά με την Παρακολούθηση συστήματος"
 
 #: src/main.cpp:61
-#, kde-format
+#, fuzzy, kde-format
 msgid "System Monitor"
-msgstr ""
+msgstr "Παρακολούθηση συστήματος"
 
 #: src/main.cpp:63
-#, kde-format
+#, fuzzy, kde-format
 msgid "An application for monitoring system resources"
-msgstr ""
+msgstr "Εφαρμογή παρακολούθησης των πόρων του συστήματος"
 
 #: src/main.cpp:65
-#, kde-format
+#, fuzzy, kde-format
 msgid "© 2025 Plasma Development Team"
-msgstr ""
+msgstr "© 2025 Ομάδα ανάπτυξης του Plasma"
 
 #: src/main.cpp:71
-#, kde-format
+#, fuzzy, kde-format
 msgid "Arjen Hiemstra"
-msgstr ""
+msgstr "Arjen Hiemstra"
 
 #: src/main.cpp:71 src/main.cpp:74 src/main.cpp:76 src/main.cpp:77
-#, kde-format
+#, fuzzy, kde-format
 msgid "Development"
-msgstr ""
+msgstr "Ανάπτυξη"
 
 #: src/main.cpp:72
-#, kde-format
+#, fuzzy, kde-format
 msgid "Uri Herrera"
-msgstr ""
+msgstr "Uri Herrera"
 
 #: src/main.cpp:72
-#, kde-format
+#, fuzzy, kde-format
 msgid "Design"
-msgstr ""
+msgstr "Σχεδίαση"
 
 #: src/main.cpp:73
-#, kde-format
+#, fuzzy, kde-format
 msgid "Nate Graham"
-msgstr ""
+msgstr "Nate Graham"
 
 #: src/main.cpp:73 src/main.cpp:75
-#, kde-format
+#, fuzzy, kde-format
 msgid "Design and Quality Assurance"
-msgstr ""
+msgstr "Σχεδίαση και διασφάλιση ποιότητας"
 
 #: src/main.cpp:74
-#, kde-format
+#, fuzzy, kde-format
 msgid "David Redondo"
-msgstr ""
+msgstr "David Redondo"
 
 #: src/main.cpp:75
-#, kde-format
+#, fuzzy, kde-format
 msgid "Noah Davis"
-msgstr ""
+msgstr "Noah Davis"
 
 #: src/main.cpp:76
-#, kde-format
+#, fuzzy, kde-format
 msgid "Marco Martin"
-msgstr ""
+msgstr "Marco Martin"
 
 #: src/main.cpp:77
-#, kde-format
+#, fuzzy, kde-format
 msgid "David Edmundson"
-msgstr ""
+msgstr "David Edmundson"
 
 #: src/main.cpp:79
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Πέτρος Βιδάλης"
 
 #: src/main.cpp:79
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "pvidalis@gmail.com"
 
 #: src/Main.qml:88
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Tools"
-msgstr ""
+msgstr "Εργαλεία"
 
 #: src/Main.qml:93
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add New Page…"
-msgstr ""
+msgstr "Προσθήκη νέας σελίδας…"
 
 #: src/Main.qml:100
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Edit or Remove Pages…"
-msgstr ""
+msgstr "Επεξεργασία ή αφαίρεση σελίδων…"
 
 #: src/Main.qml:106
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Export Current Page…"
-msgstr ""
+msgstr "Εξαγωγή τρέχουσας σελίδας…"
 
 #: src/Main.qml:114
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Import Page…"
-msgstr ""
+msgstr "Εισαγωγή σελίδας…"
 
 #: src/Main.qml:120
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Get New Pages…"
-msgstr ""
+msgstr "Λήψη νέων σελίδων…"
 
 #: src/Main.qml:137
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Expand Sidebar"
-msgstr ""
+msgstr "Ανάπτυξη πλευρικής μπάρας"
 
 #: src/Main.qml:137
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Collapse Sidebar"
-msgstr ""
+msgstr "Σύμπτυξη πλευρικής μπάρας"
 
 #: src/Main.qml:147
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Report Bug…"
-msgstr ""
+msgstr "Αναφορά σφάλματος…"
 
 #: src/Main.qml:153
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "About System Monitor"
-msgstr ""
+msgstr "Σχετικά με την Παρακολούθηση συστήματος"
 
 #: src/Main.qml:160
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "About KDE"
-msgstr ""
+msgstr "Σχετικά με το KDE"
 
 #: src/Main.qml:266
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@window:title"
 msgid "Add New Page"
-msgstr ""
+msgstr "Προσθήκη νέας σελίδας"
 
 #: src/Main.qml:287
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@window:title"
 msgid "Edit Pages"
-msgstr ""
+msgstr "Επεξεργασία σελίδων"
 
 #: src/Main.qml:310
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window %1 is the name of the page that is being exported"
 msgid "Export %1"
-msgstr ""
+msgstr "Εξαγωγή %1"
 
 #: src/Main.qml:312 src/Main.qml:322
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Name filter in file dialog"
 msgid "System Monitor page (*.page)"
-msgstr ""
+msgstr "Σελίδα της Παρακολούθησης συστήματος (*.page)"
 
 #: src/Main.qml:320
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Import Page"
-msgstr ""
+msgstr "Εισαγωγή σελίδας"
 
 #: src/Main.qml:346
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "System Monitor has fallen back to software rendering because hardware "
 "acceleration is not available, and visual glitches may appear. Please check "
 "your graphics drivers."
 msgstr ""
+"Η Παρακολούθηση συστήματος χρησιμοποιεί απόδοση γραφικών μέσω λογισμικού "
+"επειδή δεν είναι διαθέσιμη η επιτάχυνση υλικού. Ενδέχεται να εμφανιστούν "
+"προβλήματα στην προβολή. Ελέγξτε τους οδηγούς γραφικών σας."
 
 #: src/page/ColumnControl.qml:117
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Section"
-msgstr ""
+msgstr "Προσθήκη ενότητας"
 
 #: src/page/ColumnControl.qml:121
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Separator"
-msgstr ""
+msgstr "Προσθήκη διαχωριστικού"
 
 #: src/page/ColumnControl.qml:130
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Show Background"
-msgstr ""
+msgstr "Εμφάνιση φόντου"
 
 #: src/page/ColumnControl.qml:137
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Remove Background Margins"
-msgstr ""
+msgstr "Αφαίρεση περιθωρίων φόντου"
 
 #: src/page/EditablePage.qml:122
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Edit Page"
-msgstr ""
+msgstr "Επεξεργασία σελίδας"
 
 #: src/page/EditablePage.qml:132
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Save Changes"
-msgstr ""
+msgstr "Αποθήκευση αλλαγών"
 
 #: src/page/EditablePage.qml:142
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Discard Changes"
-msgstr ""
+msgstr "Απόρριψη αλλαγών"
 
 #: src/page/EditablePage.qml:153
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Configure Page…"
-msgstr ""
+msgstr "Διαμόρφωση σελίδας…"
 
 #: src/page/EditablePage.qml:162
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Row"
-msgstr ""
+msgstr "Προσθήκη γραμμής"
 
 #: src/page/EditablePage.qml:171
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Title"
-msgstr ""
+msgstr "Προσθήκη τίτλου"
 
 #: src/page/EditablePage.qml:184
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window %1 is page title"
 msgid "Configure Page \"%1\""
-msgstr ""
+msgstr "Διαμόρφωση σελίδας «%1»"
 
 #: src/page/EditablePage.qml:186
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Save"
-msgstr ""
+msgstr "Αποθήκευση"
 
 #: src/page/EditorToolBar.qml:36
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add"
-msgstr ""
+msgstr "Προσθήκη"
 
 #: src/page/EditorToolBar.qml:56
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Remove"
-msgstr ""
+msgstr "Αφαίρεση"
 
 #: src/page/FaceConfigurationPage.qml:25
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window %1 is face name"
 msgid "Configure %1"
-msgstr ""
+msgstr "Διαμόρφωση %1"
 
 #: src/page/FaceConfigurationPage.qml:32
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Close"
-msgstr ""
+msgstr "Κλείσιμο"
 
 #: src/page/FaceConfigurationPage.qml:39
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Load Preset…"
-msgstr ""
+msgstr "Φόρτωση προρύθμισης…"
 
 #: src/page/FaceConfigurationPage.qml:45
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Get New Presets…"
-msgstr ""
+msgstr "Λήψη νέων προρυθμίσεων…"
 
 #: src/page/FaceConfigurationPage.qml:56
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Save Settings as Preset"
-msgstr ""
+msgstr "Αποθήκευση ρυθμίσεων ως προρύθμισης"
 
 #: src/page/FaceConfigurationPage.qml:60
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:status %1 is preset name"
 msgid "Saved settings as preset %1."
-msgstr ""
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν ως προρύθμιση %1."
 
 #: src/page/FaceConfigurationPage.qml:66 src/page/PageContents.qml:357
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Chart as Desktop Widget"
-msgstr ""
+msgstr "Προσθήκη του γραφήματος ως συστατικού στην επιφάνεια εργασίας"
 
 #: src/page/FaceConfigurationPage.qml:81
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Get New Display Styles…"
-msgstr ""
+msgstr "Λήψη νέων στιλ προβολής…"
 
 #: src/page/FaceConfigurationPage.qml:104
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:status %1 is preset name"
 msgid "Loaded preset %1."
-msgstr ""
+msgstr "Φορτώθηκε η προρύθμιση %1."
 
 #: src/page/FaceConfigurationPage.qml:121
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Title"
-msgstr ""
+msgstr "Τίτλος"
 
 #: src/page/FaceConfigurationPage.qml:127
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Show Title"
-msgstr ""
+msgstr "Εμφάνιση τίτλου"
 
 #: src/page/FaceConfigurationPage.qml:145
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Display Style"
-msgstr ""
+msgstr "Στιλ προβολής"
 
 #: src/page/FaceConfigurationPage.qml:173
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label"
 msgid "Minimum time between updates:"
-msgstr ""
+msgstr "Ελάχιστο διάστημα μεταξύ ενημερώσεων:"
 
 #: src/page/FaceConfigurationPage.qml:190
-#, kde-format
+#, fuzzy, kde-format
 msgid "No Limit"
-msgstr ""
+msgstr "Χωρίς όριο"
 
 #. i18ndp doesn't handle floats :(
 #: src/page/FaceConfigurationPage.qml:194
-#, kde-format
+#, fuzzy, kde-format
 msgid "1 second"
-msgstr ""
+msgstr "1 δευτερόλεπτο"
 
 #: src/page/FaceConfigurationPage.qml:196
-#, kde-format
+#, fuzzy, kde-format
 msgid "%1 seconds"
-msgstr ""
+msgstr "%1 δευτερόλεπτα"
 
 #: src/page/FacesModel.cpp:46
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:placeholder"
 msgid "No Chart"
-msgstr ""
+msgstr "Κανένα γράφημα"
 
 #: src/page/LoadPresetDialog.qml:23
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Load Preset"
-msgstr ""
+msgstr "Φόρτωση προρύθμισης"
 
 #: src/page/LoadPresetDialog.qml:38
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Load"
-msgstr ""
+msgstr "Φόρτωση"
 
 #: src/page/MissingSensorsDialog.qml:23
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title"
 msgid "Replace Missing Sensors"
-msgstr ""
+msgstr "Αντικατάσταση αισθητήρων που λείπουν"
 
 #: src/page/MoveButton.qml:23
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Move"
-msgstr ""
+msgstr "Μετακίνηση"
 
 #: src/page/PageContents.qml:107 src/page/PageEditor.qml:141
-#, kde-format
+#, fuzzy, kde-format
 msgid "This page is missing some sensors and will not display correctly."
 msgstr ""
+"Λείπουν ορισμένοι αισθητήρες από αυτή τη σελίδα και δεν θα εμφανιστεί σωστά."
 
 #: src/page/PageContents.qml:112 src/page/PageEditor.qml:145
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Fix…"
-msgstr ""
+msgstr "Διόρθωση…"
 
 #: src/page/PageContents.qml:124
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "A new version of this page was installed, but you made changes to this page. "
 "The changes have been copied to %1 (Old Version)."
 msgstr ""
+"Εγκαταστάθηκε νεότερη έκδοση της σελίδας που είχατε τροποποιήσει. Οι αλλαγές "
+"σας αντιγράφηκαν στο «%1 (Παλιά έκδοση)»."
 
 #: src/page/PageContents.qml:125
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "A new version of this page was installed, but you made changes to this page. "
 "Would you like to keep your changes or discard your changes and use the new "
 "version of the page?"
 msgstr ""
+"Εγκαταστάθηκε νεότερη έκδοση της σελίδας που είχατε τροποποιήσει. Θέλετε να "
+"διατηρήσετε τις αλλαγές σας ή να τις απορρίψετε και να χρησιμοποιήσετε τη "
+"νέα έκδοση;"
 
 #: src/page/PageContents.qml:133
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Keep Changes"
-msgstr ""
+msgstr "Διατήρηση αλλαγών"
 
 #: src/page/PageContents.qml:139
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Discard Changes"
-msgstr ""
+msgstr "Απόρριψη αλλαγών"
 
 #: src/page/PageDialog.qml:21
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Add"
-msgstr ""
+msgstr "Προσθήκη"
 
 #: src/page/PageDialog.qml:24
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:placeholder"
 msgid "New Page"
-msgstr ""
+msgstr "Νέα σελίδα"
 
 #: src/page/PageDialog.qml:85
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
-msgstr ""
+msgstr "Όνομα:"
 
 #: src/page/PageDialog.qml:96
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:status"
 msgid "Name cannot be empty."
-msgstr ""
+msgstr "Το όνομα δεν μπορεί να είναι κενό."
 
 #: src/page/PageDialog.qml:100
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:textbox"
 msgid "Icon:"
-msgstr ""
+msgstr "Εικονίδιο:"
 
 #: src/page/PageDialog.qml:105
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Page Margins:"
-msgstr ""
+msgstr "Περιθώρια σελίδας:"
 
 #: src/page/PageDialog.qml:118
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "None"
-msgstr ""
+msgstr "Κανένα"
 
 #: src/page/PageDialog.qml:119
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Small"
-msgstr ""
+msgstr "Μικρά"
 
 #: src/page/PageDialog.qml:120
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Large"
-msgstr ""
+msgstr "Μεγάλα"
 
 #: src/page/PageDialog.qml:129
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Use Actions From:"
-msgstr ""
+msgstr "Χρήση ενεργειών από:"
 
 #: src/page/PageDialog.qml:147
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Load this page:"
-msgstr ""
+msgstr "Φόρτωση αυτής της σελίδας:"
 
 #: src/page/PageDialog.qml:160
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "When needed"
-msgstr ""
+msgstr "Όταν χρειάζεται"
 
 #: src/page/PageDialog.qml:161
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "During application startup"
-msgstr ""
+msgstr "Κατά την εκκίνηση της εφαρμογής"
 
 #: src/page/PageEditor.qml:191
-#, kde-format
+#, fuzzy, kde-format
 msgid "New Title"
-msgstr ""
+msgstr "Νέος τίτλος"
 
 #: src/page/PageSortDialog.qml:97
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Show Page"
-msgstr ""
+msgstr "Εμφάνιση σελίδας"
 
 #: src/page/PageSortDialog.qml:98
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide Page"
-msgstr ""
+msgstr "Απόκρυψη σελίδας"
 
 #: src/page/PageSortDialog.qml:142
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Do not reset the page"
-msgstr ""
+msgstr "Να μη γίνει επαναφορά της σελίδας"
 
 #: src/page/PageSortDialog.qml:146
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:intable"
 msgid "The page will be reset to its default state"
-msgstr ""
+msgstr "Η σελίδα θα επανέλθει στην προεπιλεγμένη της κατάσταση"
 
 #: src/page/PageSortDialog.qml:155
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset the page to its default state"
-msgstr ""
+msgstr "Επαναφορά της σελίδας στην προεπιλεγμένη της κατάσταση"
 
 #: src/page/PageSortDialog.qml:164
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Do not remove this page"
-msgstr ""
+msgstr "Να μη γίνει αφαίρεση της σελίδας"
 
 #: src/page/PageSortDialog.qml:168
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:intable"
 msgid "The page will be removed"
-msgstr ""
+msgstr "Η σελίδα θα αφαιρεθεί"
 
 #: src/page/PageSortDialog.qml:177
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove this page"
-msgstr ""
+msgstr "Αφαίρεση αυτής της σελίδας"
 
 #: src/page/PageSortDialog.qml:195
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label:listbox"
 msgid "Start with:"
-msgstr ""
+msgstr "Έναρξη με:"
 
 #: src/page/PageSortDialog.qml:204
-#, kde-format
+#, fuzzy, kde-format
 msgid "Last Visited Page"
-msgstr ""
+msgstr "Τελευταία σελίδα που προβλήθηκε"
 
 #: src/page/RowControl.qml:127
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Add Column"
-msgstr ""
+msgstr "Προσθήκη στήλης"
 
 #: src/page/RowControl.qml:136
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action"
 msgid "Height"
-msgstr ""
+msgstr "Ύψος"
 
 #: src/page/RowControl.qml:140
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Balanced"
-msgstr ""
+msgstr "Ισορροπημένο"
 
 #: src/page/RowControl.qml:141
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Try and use the same height across different rows."
-msgstr ""
+msgstr "Προσπαθεί να διατηρεί το ίδιο ύψος σε διαφορετικές γραμμές."
 
 #: src/page/RowControl.qml:149
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Minimum"
-msgstr ""
+msgstr "Ελάχιστο"
 
 #: src/page/RowControl.qml:150
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltop"
 msgid "Use the minimum amount of height needed to display contents correctly."
 msgstr ""
+"Χρησιμοποιεί το ελάχιστο ύψος που απαιτείται για να εμφανίζονται σωστά τα "
+"περιεχόμενα."
 
 #: src/page/RowControl.qml:158
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Maximum"
-msgstr ""
+msgstr "Μέγιστο"
 
 #: src/page/RowControl.qml:159
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Try to use as much height as possible."
-msgstr ""
+msgstr "Προσπαθεί να χρησιμοποιεί όσο το δυνατόν περισσότερο ύψος."
 
 #: src/page/RowControl.qml:167
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Half Page Height"
-msgstr ""
+msgstr "Μισό ύψος σελίδας"
 
 #: src/page/RowControl.qml:168
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Use half the height of the page."
-msgstr ""
+msgstr "Χρησιμοποιεί το μισό ύψος της σελίδας."
 
 #: src/table/AffinityDialog.qml:23
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Set Affinity"
-msgstr ""
+msgstr "Ορισμός επιτρεπόμενων πυρήνων"
 
 #: src/table/AffinityDialog.qml:54
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@label"
 msgid "Allow to run on:"
-msgstr ""
+msgstr "Να επιτρέπεται η εκτέλεση στους εξής πυρήνες:"
 
 #: src/table/AffinityDialog.qml:73
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:check CPU core number"
 msgid "CPU %1"
-msgstr ""
+msgstr "CPU %1"
 
 #: src/table/AffinityDialog.qml:109
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Select All"
-msgstr ""
+msgstr "Επιλογή όλων"
 
 #: src/table/AffinityDialog.qml:121
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Clear All"
-msgstr ""
+msgstr "Κατάργηση όλων των επιλογών"
 
 #: src/table/AffinityDialog.qml:129
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Invert"
-msgstr ""
+msgstr "Αντιστροφή επιλογής"
 
 #: src/table/ColumnConfigurationDialog.qml:48
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@window:title"
 msgid "Configure Columns"
-msgstr ""
+msgstr "Διαμόρφωση στηλών"
 
 #: src/table/ColumnConfigurationDialog.qml:128
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Enabled Columns"
-msgstr ""
+msgstr "Ενεργές στήλες"
 
 #: src/table/ColumnConfigurationDialog.qml:128
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Disabled Columns"
-msgstr ""
+msgstr "Ανενεργές στήλες"
 
 #: src/table/ColumnConfigurationDialog.qml:262
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Hidden"
-msgstr ""
+msgstr "Κρυφή"
 
 #: src/table/ColumnConfigurationDialog.qml:263
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text Only"
-msgstr ""
+msgstr "Μόνο κείμενο"
 
 #: src/table/ColumnConfigurationDialog.qml:267
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Line Chart"
-msgstr ""
+msgstr "Γράφημα γραμμής"
 
 #: src/table/ColumnConfigurationDialog.qml:271
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Text Only (Scaled to 100%)"
-msgstr ""
+msgstr "Μόνο κείμενο (κλιμάκωση στο 100%)"
 
 #: src/table/ColumnConfigurationDialog.qml:272
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@item:inlistbox"
 msgid "Line Chart (Scaled to 100%)"
-msgstr ""
+msgstr "Γράφημα γραμμής (κλιμάκωση στο 100%)"
 
 #: src/table/ColumnConfigurationDialog.qml:309
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info"
 msgid "No columns matched the search"
-msgstr ""
+msgstr "Δεν βρέθηκαν στήλες που να ταιριάζουν στην αναζήτηση"
 
 #: src/table/KillDialog.qml:83
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
-msgstr ""
+msgstr "Να μην ερωτηθώ ξανά"
 
 #: src/table/ReniceDialog.qml:25
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Set Priority"
-msgstr ""
+msgstr "Ορισμός προτεραιότητας"
 
 #: src/table/ReniceDialog.qml:57
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "CPU Scheduler"
-msgstr ""
+msgstr "Χρονοπρογραμματιστής επεξεργαστή"
 
 #: src/table/ReniceDialog.qml:83
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "Normal"
-msgstr ""
+msgstr "Κανονική"
 
 #: src/table/ReniceDialog.qml:84
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid ""
 "The standard time-sharing scheduler for processes without special "
 "requirements."
 msgstr ""
+"Ο συνήθης χρονοπρογραμματισμός με κατανομή χρόνου για διεργασίες χωρίς "
+"ειδικές απαιτήσεις."
 
 #: src/table/ReniceDialog.qml:89
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "Batch"
-msgstr ""
+msgstr "Batch"
 
 #: src/table/ReniceDialog.qml:90
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid ""
 "Process is mildly disfavored in scheduling decisions, for CPU-intensive non-"
 "interactive processes."
 msgstr ""
+"Η διεργασία έχει ελαφρώς χαμηλότερη προτεραιότητα στον χρονοπρογραμματισμό. "
+"Κατάλληλο για μη διαδραστικές διεργασίες που απαιτούν πολλούς πόρους του "
+"επεξεργαστή."
 
 #: src/table/ReniceDialog.qml:95
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "Round robin"
-msgstr ""
+msgstr "Κυκλική εναλλαγή"
 
 #: src/table/ReniceDialog.qml:96
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid "Process will run whenever runnable, with timeslicing."
-msgstr ""
+msgstr "Η διεργασία εκτελείται όποτε είναι έτοιμη, με κατανομή χρόνου."
 
 #: src/table/ReniceDialog.qml:101
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "FIFO"
-msgstr ""
+msgstr "FIFO"
 
 #: src/table/ReniceDialog.qml:102
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid "Process will run whenever runnable, with no timeslicing."
 msgstr ""
+"Η διεργασία εκτελείται όποτε είναι έτοιμη, χωρίς κατανομή σε χρονικά "
+"διαστήματα."
 
 #: src/table/ReniceDialog.qml:120
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@title:group"
 msgid "I/O Scheduler"
-msgstr ""
+msgstr "Χρονοπρογραμματιστής εισόδου/εξόδου"
 
 #: src/table/ReniceDialog.qml:146
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Normal"
-msgstr ""
+msgstr "Κανονική"
 
 #: src/table/ReniceDialog.qml:147
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid "Process' priority is based on the CPU priority."
 msgstr ""
+"Η προτεραιότητα της διεργασίας βασίζεται στην προτεραιότητά της στον "
+"επεξεργαστή."
 
 #: src/table/ReniceDialog.qml:152
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Idle"
-msgstr ""
+msgstr "Σε αδράνεια"
 
 #: src/table/ReniceDialog.qml:153
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid ""
 "Process can only use the hard disk when no other process has used it very "
 "recently."
 msgstr ""
+"Η διεργασία μπορεί να χρησιμοποιήσει τον σκληρό δίσκο μόνο αν καμία άλλη "
+"διεργασία δεν τον έχει χρησιμοποιήσει πολύ πρόσφατα."
 
 #: src/table/ReniceDialog.qml:158
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Best Effort"
-msgstr ""
+msgstr "Βέλτιστου έργου"
 
 #: src/table/ReniceDialog.qml:159
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid "Process is given higher priority to access the hard disk than normal."
 msgstr ""
+"Η διεργασία αποκτά πρόσβαση στον σκληρό δίσκο με προτεραιότητα μεγαλύτερη "
+"από την κανονική."
 
 #: src/table/ReniceDialog.qml:164
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Real Time"
-msgstr ""
+msgstr "Πραγματικού χρόνου"
 
 #: src/table/ReniceDialog.qml:165
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip from ContextualHelpButton"
 msgid ""
 "Process gets immediate access to the hard disk whenever needed, regardless "
 "of what else is going on."
 msgstr ""
+"Η διεργασία αποκτά αμέσως πρόσβαση στον σκληρό δίσκο όποτε το χρειάζεται, "
+"ανεξάρτητα από τις υπόλοιπες διεργασίες."
 
 #: src/table/ReniceDialog.qml:211
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Lower process priority"
 msgid "Low priority"
-msgstr ""
+msgstr "Χαμηλή προτεραιότητα"
 
 #: src/table/ReniceDialog.qml:218
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Higher process priority"
 msgid "High priority"
-msgstr ""
+msgstr "Υψηλή προτεραιότητα"
 
 #: src/table/ReniceDialog.qml:268
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Lower I/O priority"
 msgid "Low priority"
-msgstr ""
+msgstr "Χαμηλή προτεραιότητα"
 
 #: src/table/ReniceDialog.qml:275
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Higher I/O priority"
 msgid "High priority"
-msgstr ""
+msgstr "Υψηλή προτεραιότητα"
 
 #: src/ToolsModel.cpp:37
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Kill a Window…"
-msgstr ""
+msgstr "Αναγκαστικός τερματισμός παραθύρου…"
 
 #: src/ToolsModel.cpp:115
 #, kde-format
