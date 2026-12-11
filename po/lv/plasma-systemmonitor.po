@@ -386,7 +386,7 @@ msgstr "Aizvērt"
 #, kde-format
 msgctxt "@action"
 msgid "Load Preset…"
-msgstr "Ielādēt priekšiestatījumus…"
+msgstr "Ielādēt sagatavi…"
 
 #: src/page/FaceConfigurationPage.qml:45
 #, kde-format
@@ -398,13 +398,13 @@ msgstr "Iegūt jaunus priekšiestatījumus…"
 #, kde-format
 msgctxt "@action"
 msgid "Save Settings as Preset"
-msgstr "Saglabāt iestatījumus priekšiestatījumos"
+msgstr "Saglabāt iestatījumus kā sagatavi"
 
 #: src/page/FaceConfigurationPage.qml:60
 #, kde-format
 msgctxt "@info:status %1 is preset name"
 msgid "Saved settings as preset %1."
-msgstr "Iestatījumi saglabāti priekšiestatījumos %1."
+msgstr "Iestatījumi saglabāti kā sagatave „%1“."
 
 #: src/page/FaceConfigurationPage.qml:66 src/page/PageContents.qml:358
 #, kde-format
@@ -503,7 +503,7 @@ msgstr "Šajā lapā trūkst atsevišķu sensoru un tā korekti neatveidosies."
 #, kde-format
 msgctxt "@action:button"
 msgid "Fix…"
-msgstr "Labt…"
+msgstr "Labot…"
 
 #: src/page/PageContents.qml:125
 #, kde-format
@@ -512,7 +512,7 @@ msgid ""
 "The changes have been copied to %1 (Old Version)."
 msgstr ""
 "Ir instalēta jauna šīs lapas versija, bet jūs šīs lapas veco versiju "
-"izmainījāt. Šīs izmaiņas ir nokopētas uz „%1“ (veco versiju)."
+"izmainījāt. Šīs izmaiņas ir nokopētas lapā „%1 (vecā versija)“."
 
 #: src/page/PageContents.qml:126
 #, kde-format
@@ -636,7 +636,7 @@ msgstr "Slēpt lapu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Do not reset the page"
-msgstr "Neatstatīt lapu"
+msgstr "Neatiestatīt lapu"
 
 #: src/page/PageSortDialog.qml:146
 #, kde-format
@@ -755,7 +755,7 @@ msgstr "CPU %1"
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
-msgstr "Atlasītu visu"
+msgstr "Atlasīt visu"
 
 #: src/table/AffinityDialog.qml:138
 #, kde-format
@@ -859,7 +859,7 @@ msgstr "Standarta laika dalīšanas plānotājs procesiem bez īpašām prasīb�
 #, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "Batch"
-msgstr "Paketes"
+msgstr "Pakešapstrāde"
 
 #: src/table/ReniceDialog.qml:90
 #, kde-format
@@ -868,8 +868,8 @@ msgid ""
 "Process is mildly disfavored in scheduling decisions, for CPU-intensive non-"
 "interactive processes."
 msgstr ""
-"Process plānošanā tiek nedaudz bremzēts. Piemērots CPU intensīviem ne "
-"interaktīviem procesiem."
+"Process plānošanā tiek nedaudz bremzēts. Piemērots CPU intensīviem "
+"neinteraktīviem procesiem."
 
 #: src/table/ReniceDialog.qml:95
 #, kde-format
@@ -949,7 +949,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Real Time"
-msgstr "Reāllaika"
+msgstr "Reāllaiks"
 
 #: src/table/ReniceDialog.qml:165
 #, kde-format
