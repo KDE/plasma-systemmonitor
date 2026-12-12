@@ -9,3 +9,8 @@ Version=6
 # is only PSS.
 Id=memory-column
 Script=plasma-systemmonitor-replace-vmpss.py
+
+# The default icon of the Applications page was changed to a symbolic one, but
+# the page is saved with its icon whenever System Monitor is closed.
+Id=applications-symbolic-icon
+Script=plasma-systemmonitor-applications-symbolic-icon.py

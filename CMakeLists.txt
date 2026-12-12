@@ -86,6 +86,7 @@ install(FILES org.kde.plasma-systemmonitor.metainfo.xml DESTINATION ${KDE_INSTAL
 
 install(FILES kconf_update/plasma-systemmonitor.upd DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
 install(PROGRAMS kconf_update/plasma-systemmonitor-replace-vmpss.py DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
+install(PROGRAMS kconf_update/plasma-systemmonitor-applications-symbolic-icon.py DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})
 
 file(GLOB_RECURSE ALL_CLANG_FORMAT_SOURCE_FILES *.cpp *.h)
 kde_clang_format(${ALL_CLANG_FORMAT_SOURCE_FILES})
