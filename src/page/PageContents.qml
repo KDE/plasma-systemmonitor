@@ -149,7 +149,7 @@ ColumnLayout {
         ConditionalLoader {
             required property var model
 
-            readonly property real minimumContentHeight: model.data.isTitle ? item.height : item.Layout.minimumHeight
+            readonly property real minimumContentHeight: model.data.isTitle ? item.implicitHeight : item.Layout.minimumHeight
 
             readonly property string heightMode: {
                 if (model.data.heightMode) {
