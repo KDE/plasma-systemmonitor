@@ -12,7 +12,6 @@ import QtQuick.Layouts
 
 import org.kde.kirigami as Kirigami
 
-import org.kde.ksysguard.process as Process
 import org.kde.ksysguard.sensors as Sensors
 
 Dialog {
@@ -21,12 +20,20 @@ Dialog {
     property var affinity: []
     readonly property int cpuCount: cpuCountSensor.value
     property string labelText
+    // only count CPUs shown in the grid, the affinity mask may include offline ones
+    readonly property int selectedCount: affinity ? affinity.filter(cpu => cpu < cpuCount).length : 0
+
+    function allCpus() {
+        return Array.from({ length: cpuCount }, (_, i) => i)
+    }
 
     title: i18ndc("plasma-systemmonitor", "@title:window", "Set Affinity")
     focus: true
     modal: true
 
     standardButtons: Dialog.Ok | Dialog.Cancel
+
+    Component.onCompleted: standardButton(Dialog.Ok).enabled = Qt.binding(() => dialog.selectedCount > 0)
 
     header: Kirigami.DialogHeader {
         dialog: dialog
@@ -61,98 +68,87 @@ Dialog {
         RowLayout {
             spacing: Kirigami.Units.largeSpacing
 
-            Kirigami.Icon {
-                // match the height of CPU grid and buttons, don't get too small with few CPUs
-                Layout.preferredWidth: Math.max(affinitySection.height, Kirigami.Units.gridUnit * 6)
-                Layout.preferredHeight: Layout.preferredWidth
-                Layout.alignment: Qt.AlignTop
-                source: "cpu"
-            }
+            CheckBox {
+                id: allCpusCheckbox
 
-            ColumnLayout {
-                id: affinitySection
-                Layout.fillWidth: true
-                spacing: Kirigami.Units.smallSpacing
-
-                GridLayout {
-                    id: cpuGrid
-                    columns: Math.ceil(Math.sqrt(dialog.cpuCount))
-                    rowSpacing: Kirigami.Units.smallSpacing
-                    columnSpacing: Kirigami.Units.largeSpacing
-
-                    Repeater {
-                        model: dialog.cpuCount
-
-                        CheckBox {
-                            id: cpuCheckbox
-                            required property int index
-
-                            text: i18ndc("plasma-systemmonitor", "@option:check CPU core number", "CPU %1", index + 1)
-
-                            Connections {
-                                target: dialog
-                                function onAffinityChanged() {
-                                    cpuCheckbox.checked = dialog.affinity ? dialog.affinity.indexOf(cpuCheckbox.index) !== -1 : false
-                                }
-                            }
-
-                            Component.onCompleted: {
-                                checked = dialog.affinity ? dialog.affinity.indexOf(index) !== -1 : false
-                            }
-
-                            onClicked: {
-                                let newAffinity = dialog.affinity ? dialog.affinity.slice() : []
-                                const currentIndex = newAffinity.indexOf(index)
-
-                                if (checked && currentIndex === -1) {
-                                    newAffinity.push(index)
-                                    newAffinity.sort((a, b) => a - b)
-                                } else if (!checked && currentIndex !== -1) {
-                                    newAffinity.splice(currentIndex, 1)
-                                }
-
-                                dialog.affinity = newAffinity
-                            }
-                        }
+                function stateFromAffinity() {
+                    if (dialog.selectedCount === 0) {
+                        return Qt.Unchecked
                     }
+                    return dialog.selectedCount === dialog.cpuCount ? Qt.Checked : Qt.PartiallyChecked
                 }
 
-                RowLayout {
-                    Layout.fillWidth: true
-                    spacing: Kirigami.Units.smallSpacing
+                Layout.fillWidth: true
+                text: i18ndc("plasma-systemmonitor", "@option:check select or deselect all CPU cores", "All CPUs")
+                tristate: true
+                checkState: stateFromAffinity()
 
-                    Button {
-                        Layout.fillWidth: true
-                        text: i18ndc("plasma-systemmonitor", "@action:button", "Select All")
-                        onClicked: {
-                            let allCpus = []
-                            for (let i = 0; i < dialog.cpuCount; i++) {
-                                allCpus.push(i)
-                            }
-                            dialog.affinity = allCpus
+                // clicking selects all or none if all are selected
+                nextCheckState: function() {
+                    return checkState === Qt.Checked ? Qt.Unchecked : Qt.Checked
+                }
+
+                onClicked: {
+                    if (checkState === Qt.Checked) {
+                        dialog.affinity = dialog.allCpus()
+                    } else {
+                        dialog.affinity = []
+                    }
+                    // keep following the CPU checkboxes after the click
+                    checkState = Qt.binding(stateFromAffinity)
+                }
+            }
+
+            Button {
+                text: i18ndc("plasma-systemmonitor", "@action:button", "Invert")
+                icon.name: "edit-select-invert"
+                onClicked: dialog.affinity = dialog.allCpus().filter(i => !dialog.affinity?.includes(i))
+            }
+        }
+
+        Kirigami.Separator {
+            Layout.fillWidth: true
+        }
+
+        GridLayout {
+            id: cpuGrid
+            Layout.fillWidth: true
+            columns: Math.ceil(Math.sqrt(dialog.cpuCount))
+            rowSpacing: Kirigami.Units.smallSpacing
+            columnSpacing: Kirigami.Units.largeSpacing
+
+            Repeater {
+                model: dialog.cpuCount
+
+                CheckBox {
+                    id: cpuCheckbox
+                    required property int index
+
+                    text: i18ndc("plasma-systemmonitor", "@option:check CPU core number", "CPU %1", index + 1)
+
+                    Connections {
+                        target: dialog
+                        function onAffinityChanged() {
+                            cpuCheckbox.checked = dialog.affinity ? dialog.affinity.indexOf(cpuCheckbox.index) !== -1 : false
                         }
                     }
 
-                    Button {
-                        Layout.fillWidth: true
-                        text: i18ndc("plasma-systemmonitor", "@action:button", "Clear All")
-                        onClicked: {
-                            dialog.affinity = []
-                        }
+                    Component.onCompleted: {
+                        checked = dialog.affinity ? dialog.affinity.indexOf(index) !== -1 : false
                     }
 
-                    Button {
-                        Layout.fillWidth: true
-                        text: i18ndc("plasma-systemmonitor", "@action:button", "Invert")
-                        onClicked: {
-                            let inverted = []
-                            for (let i = 0; i < dialog.cpuCount; i++) {
-                                if (!dialog.affinity.includes(i)) {
-                                    inverted.push(i)
-                                }
-                            }
-                            dialog.affinity = inverted
+                    onClicked: {
+                        let newAffinity = dialog.affinity ? dialog.affinity.slice() : []
+                        const currentIndex = newAffinity.indexOf(index)
+
+                        if (checked && currentIndex === -1) {
+                            newAffinity.push(index)
+                            newAffinity.sort((a, b) => a - b)
+                        } else if (!checked && currentIndex !== -1) {
+                            newAffinity.splice(currentIndex, 1)
                         }
+
+                        dialog.affinity = newAffinity
                     }
                 }
             }
