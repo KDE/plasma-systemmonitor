@@ -47,10 +47,11 @@ TreeViewDelegate
     }
 
     onHoveredChanged: {
+        // Workaround for QTBUG-117444: hover can enter the next cell before it leaves this one.
         if (hovered) {
-            treeView.hoveredRow = row
-        } else if (treeView.hoveredRow == row) {
-            treeView.hoveredRow = -1
+            treeView.hoveredCell = root
+        } else if (treeView.hoveredCell === root) {
+            treeView.hoveredCell = null
         }
     }
 
