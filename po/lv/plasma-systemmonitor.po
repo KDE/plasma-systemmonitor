@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-systemmonitor package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-08-15 23:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -392,7 +393,7 @@ msgstr "Ielādēt sagatavi…"
 #, kde-format
 msgctxt "@action"
 msgid "Get New Presets…"
-msgstr "Iegūt jaunus priekšiestatījumus…"
+msgstr "Iegūt jaunas sagataves…"
 
 #: src/page/FaceConfigurationPage.qml:56
 #, kde-format
@@ -410,7 +411,7 @@ msgstr "Iestatījumi saglabāti kā sagatave „%1“."
 #, kde-format
 msgctxt "@action"
 msgid "Add Chart as Desktop Widget"
-msgstr "Pievienot diagrammu kā darbvirsmas logdaļu"
+msgstr "Pievienot diagrammu kā darbvirsmas logrīku"
 
 #: src/page/FaceConfigurationPage.qml:81
 #, kde-format
@@ -422,7 +423,7 @@ msgstr "Iegūt jaunus vizuālus stilus…"
 #, kde-format
 msgctxt "@info:status %1 is preset name"
 msgid "Loaded preset %1."
-msgstr "Ielādēts priekšiestatījums „%1“."
+msgstr "Ielādēta sagatave „%1“."
 
 #: src/page/FaceConfigurationPage.qml:121
 #, kde-format
@@ -474,7 +475,7 @@ msgstr "Nav diagrammas"
 #, kde-format
 msgctxt "@title:window"
 msgid "Load Preset"
-msgstr "Ielādēt priekšiestatījumu"
+msgstr "Ielādēt sagatavi"
 
 #: src/page/LoadPresetDialog.qml:38
 #, kde-format
@@ -486,7 +487,7 @@ msgstr "Ielādēt"
 #, kde-format
 msgctxt "@title"
 msgid "Replace Missing Sensors"
-msgstr "Aizvietot trūkstošos sensorus"
+msgstr "Aizstāt trūkstošos sensorus"
 
 #: src/page/MoveButton.qml:23
 #, kde-format
@@ -845,7 +846,7 @@ msgstr "CPU plānotājs"
 #, kde-format
 msgctxt "@option:radio for process scheduler mode"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: src/table/ReniceDialog.qml:84
 #, kde-format
@@ -907,7 +908,7 @@ msgstr "I/O plānotājs"
 #, kde-format
 msgctxt "@option:radio for I/O scheduler mode"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: src/table/ReniceDialog.qml:147
 #, kde-format
