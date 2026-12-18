@@ -109,7 +109,8 @@ FocusScope {
                     }
                 }
             }
-            property int hoveredRow: -1
+            property BaseCellDelegate hoveredCell: null
+            readonly property int hoveredRow: hoveredCell ? hoveredCell.row : -1
             property int sortColumn: root.sortColumn
 
             // FIXME Until Tableview correctly reverses its columns, see QTBUG-90547
