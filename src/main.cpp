@@ -89,6 +89,7 @@ int main(int argc, char **argv)
     aboutData.setupCommandLine(parser.get());
     parser->addOption({QStringLiteral("page-id"), QStringLiteral("Start with the specified page ID shown"), QStringLiteral("page-id")});
     parser->addOption({QStringLiteral("page-name"), QStringLiteral("Start with the specified page name shown"), QStringLiteral("page-name")});
+    parser->addOption({QStringLiteral("preload"), QStringLiteral("Start in the background, optimizing a later start")});
     parser->process(app);
     aboutData.processCommandLine(parser.get());
     CommandLineArguments::initFrom(parser.get());
@@ -97,12 +98,17 @@ int main(int argc, char **argv)
 
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
-    engine.loadFromModule("org.kde.systemmonitor", "Main");
+    if (!parser->isSet(QStringLiteral("preload"))) {
+        engine.loadFromModule("org.kde.systemmonitor", "Main");
+    }
 
-    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&parser](const QStringList &arguments) {
+    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&engine, &parser](const QStringList &arguments) {
         parser->parse(arguments);
         auto parsedData = CommandLineArguments::parsedDataFrom(parser.get());
 
+        if (qApp->topLevelWindows().isEmpty() && !parser->isSet(QStringLiteral("preload"))) {
+            engine.loadFromModule("org.kde.systemmonitor", "Main");
+        }
         if (!qApp->topLevelWindows().isEmpty()) {
             QWindow *win = qApp->topLevelWindows().first();
             KWindowSystem::updateStartupId(win);
