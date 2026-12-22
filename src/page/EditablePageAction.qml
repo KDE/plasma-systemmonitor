@@ -16,12 +16,14 @@ Kirigami.PagePoolAction {
     id: action
 
     required property PageController controller
+    required property PageLoadState loadState
     readonly property string fileName: controller.fileName
 
     page: Qt.resolvedUrl("EditablePage.qml") + "?page=" + action.fileName
 
     initialProperties: {
-        "controller": action.controller
+        "controller": action.controller,
+        "loadState": action.loadState,
     }
 
     Component.onCompleted: {

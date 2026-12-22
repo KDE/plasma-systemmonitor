@@ -96,33 +96,43 @@ int main(int argc, char **argv)
 
     auto sessionManager = new SessionManager(&app);
 
+    const auto busInterface = QDBusConnection::sessionBus().interface();
+    bool systemStatsStarted = false;
+    const auto startSystemStats = [&busInterface, &systemStatsStarted]() {
+        if (systemStatsStarted || !busInterface) {
+            return;
+        }
+        systemStatsStarted = true;
+        // QDBusConnectionInterface::StartService is blocking so we do it manually
+        busInterface->asyncCall(QStringLiteral("StartServiceByName"), QStringLiteral("org.kde.ksystemstats1"), 0u);
+    };
+
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
-    if (!parser->isSet(QStringLiteral("preload"))) {
-        engine.loadFromModule("org.kde.systemmonitor", "Main");
+    engine.loadFromModule("org.kde.systemmonitor", "Main");
+    if (!CommandLineArguments::data().preload) {
+        startSystemStats();
     }
 
-    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&engine, &parser](const QStringList &arguments) {
+    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&parser, &startSystemStats](const QStringList &arguments) {
         parser->parse(arguments);
         auto parsedData = CommandLineArguments::parsedDataFrom(parser.get());
 
-        if (qApp->topLevelWindows().isEmpty() && !parser->isSet(QStringLiteral("preload"))) {
-            engine.loadFromModule("org.kde.systemmonitor", "Main");
-        }
         if (!qApp->topLevelWindows().isEmpty()) {
             QWindow *win = qApp->topLevelWindows().first();
             KWindowSystem::updateStartupId(win);
-            KWindowSystem::activateWindow(win);
+            if (win->isVisible()) {
+                KWindowSystem::activateWindow(win);
+            } else if (!parsedData.preload) {
+                startSystemStats();
+                win->show();
+            }
 
             if (!parsedData.pageId.isEmpty() || !parsedData.pageName.isEmpty()) {
                 QMetaObject::invokeMethod(win, "pageRequested", Qt::DirectConnection, parsedData.pageId, parsedData.pageName);
             }
         }
     });
-    // QDBusConnectionInterface::StartService is blocking so we do it manually
-    const auto busInterface = QDBusConnection::sessionBus().interface();
-    busInterface->asyncCall(QStringLiteral("StartServiceByName"), QStringLiteral("org.kde.ksystemstats1"), 0u);
     return app.exec();
 }
-
 #include "main.moc"

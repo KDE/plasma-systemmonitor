@@ -28,6 +28,7 @@ ecm_target_qml_sources(PlasmaSystemMonitorPage SOURCES
     ColumnControl.qml
     Container.qml
     EditablePage.qml
+    PageLoadState.qml
     PageContents.qml
     PageEditor.qml
     PlaceholderRectangle.qml

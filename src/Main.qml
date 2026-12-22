@@ -30,11 +30,18 @@ Kirigami.ApplicationWindow {
 
     title: pageStack.currentItem?.title ?? ""
 
+    visible: !CommandLineArguments.preload
+
     header: contentItem.GraphicsInfo.api === GraphicsInfo.Software ? degradedWarning.createObject(app) : null
 
     Loader {
         active: !Kirigami.Settings.isMobile
         sourceComponent: GlobalMenu { }
+    }
+
+    Page.PageLoadState {
+        id: contentLoadState
+        shouldLoadContents: app.visible
     }
 
     Kirigami.PagePool {
@@ -205,6 +212,7 @@ Kirigami.ApplicationWindow {
                 icon.name: iconName
                 pagePool: pagePoolObject
                 controller: data
+                loadState: contentLoadState
                 visible: !hidden
                 onTriggered: {
                     Page.Configuration.lastVisitedPage = fileName

@@ -16,9 +16,26 @@ Kirigami.ScrollablePage {
     id: page
 
     required property PageController controller
+    required property PageLoadState loadState
     readonly property PageDataObject pageData: controller.data
     property bool edit: false
     onEditChanged: {
+        loadContentsIfAllowed()
+    }
+
+    // Defer loading page contents until loadState.shouldLoadContents becomes true.
+    readonly property bool shouldLoadContents: loadState.shouldLoadContents
+    onShouldLoadContentsChanged: {
+        if (contentLoader.status == Loader.Null) {
+            page.loadContentsIfAllowed()
+        }
+    }
+
+    function loadContentsIfAllowed() {
+        if (!page.shouldLoadContents) {
+            return
+        }
+
         if (edit) {
             contentLoader.setSource(Qt.resolvedUrl("PageEditor.qml"), {"parentPage": page, "controller": page.controller})
         } else {
@@ -62,12 +79,12 @@ Kirigami.ScrollablePage {
         target: page.controller
 
         function onLoaded() {
-            contentLoader.setSource(Qt.resolvedUrl("PageContents.qml"), {"controller": page.controller})
+            page.loadContentsIfAllowed()
         }
     }
 
     Component.onCompleted: {
-        contentLoader.setSource(Qt.resolvedUrl("PageContents.qml"), {"controller": page.controller})
+        page.loadContentsIfAllowed()
     }
 
     readonly property real heightForContent: (parent?.height ?? 0) - topPadding - bottomPadding - (globalToolBarItem?.height ?? 0)

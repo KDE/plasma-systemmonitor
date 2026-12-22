@@ -23,6 +23,11 @@ QString CommandLineArguments::pageName() const
     return data().pageName;
 }
 
+bool CommandLineArguments::preload() const
+{
+    return data().preload;
+}
+
 const CommandLineArguments::Data &CommandLineArguments::data()
 {
     if (!s_data.has_value()) {
@@ -42,5 +47,6 @@ CommandLineArguments::Data CommandLineArguments::parsedDataFrom(QCommandLinePars
     return Data{
         .pageId = parser->value(u"page-id"_s),
         .pageName = parser->value(u"page-name"_s),
+        .preload = parser->isSet(u"preload"_s),
     };
 }
