@@ -108,7 +108,7 @@ int main(int argc, char **argv)
     });
     // QDBusConnectionInterface::StartService is blocking so we do it manually
     const auto busInterface = QDBusConnection::sessionBus().interface();
-    busInterface->asyncCall(QStringLiteral("StartServiceByName"), QStringLiteral("org.kde.ksystemstats"), 0u);
+    busInterface->asyncCall(QStringLiteral("StartServiceByName"), QStringLiteral("org.kde.ksystemstats1"), 0u);
     return app.exec();
 }
 
