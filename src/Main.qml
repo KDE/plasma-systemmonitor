@@ -195,13 +195,19 @@ Kirigami.ApplicationWindow {
             model: Page.PagesModel { id: pagesModel }
 
             Page.EditablePageAction {
-                text: model.title
-                icon.name: model.icon
+                required property string title
+                required property string iconName
+                required property string fileName
+                required property Page.PageController data
+                required property bool hidden
+
+                text: title
+                icon.name: iconName
                 pagePool: pagePoolObject
-                controller: model.data
-                visible: !model.hidden
+                controller: data
+                visible: !hidden
                 onTriggered: {
-                    Page.Configuration.lastVisitedPage = model.fileName
+                    Page.Configuration.lastVisitedPage = fileName
 
                     if (app.pageStack.layers.depth > 0) {
                         app.pageStack.layers.clear()

@@ -60,7 +60,7 @@ Kirigami.Dialog {
             required property bool hidden
             required property var filesWriteable
             required property bool shouldRemoveFiles
-            required property var icon
+            required property var iconName
             required property int index
 
             width: pageList.width - pageList.leftMargin - pageList.rightMargin
@@ -106,7 +106,7 @@ Kirigami.Dialog {
                         Layout.fillWidth: true
                         Layout.fillHeight: true
 
-                        icon.name: listItemContainer.icon
+                        icon.name: listItemContainer.iconName
                         icon.width: Kirigami.Units.iconSizes.smallMedium
                         icon.height: Kirigami.Units.iconSizes.smallMedium
 

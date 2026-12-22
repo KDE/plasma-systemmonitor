@@ -47,7 +47,7 @@ QHash<int, QByteArray> PagesModel::roleNames() const
 {
     static QHash<int, QByteArray> roles{{TitleRole, "title"},
                                         {DataRole, "data"},
-                                        {IconRole, "icon"},
+                                        {IconRole, "iconName"},
                                         {FileNameRole, "fileName"},
                                         {HiddenRole, "hidden"},
                                         {FilesWriteableRole, "filesWriteable"}};

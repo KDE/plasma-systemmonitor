@@ -15,7 +15,7 @@ import org.kde.ksysguard.page
 Kirigami.ScrollablePage {
     id: page
 
-    property PageController controller
+    required property PageController controller
     readonly property PageDataObject pageData: controller.data
     property bool edit: false
     onEditChanged: {
