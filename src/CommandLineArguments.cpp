@@ -15,23 +15,32 @@ CommandLineArguments::CommandLineArguments(QObject *parent)
 
 QString CommandLineArguments::pageId() const
 {
-    if (s_commandLineParser) {
-        return s_commandLineParser->value(u"page-id"_s);
-    }
-
-    return QString{};
+    return data().pageId;
 }
 
 QString CommandLineArguments::pageName() const
 {
-    if (s_commandLineParser) {
-        return s_commandLineParser->value(u"page-name"_s);
-    }
-
-    return QString{};
+    return data().pageName;
 }
 
-void CommandLineArguments::setCommandLineParser(std::shared_ptr<QCommandLineParser> parser)
+const CommandLineArguments::Data &CommandLineArguments::data()
 {
-    s_commandLineParser = parser;
+    if (!s_data.has_value()) {
+        static Data s_defaults;
+        return s_defaults;
+    }
+    return *s_data;
+}
+
+void CommandLineArguments::initFrom(QCommandLineParser *parser)
+{
+    s_data = parsedDataFrom(parser);
+}
+
+CommandLineArguments::Data CommandLineArguments::parsedDataFrom(QCommandLineParser *parser)
+{
+    return Data{
+        .pageId = parser->value(u"page-id"_s),
+        .pageName = parser->value(u"page-name"_s),
+    };
 }

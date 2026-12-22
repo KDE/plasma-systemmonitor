@@ -41,6 +41,11 @@ Kirigami.ApplicationWindow {
         id: pagePoolObject
     }
 
+    signal pageRequested(string pageId, string pageName)
+    onPageRequested: (pageId, pageName) => {
+        pagesInstantiator.triggerPage(pageId, pageName)
+    }
+
     globalDrawer: Kirigami.GlobalDrawer {
         id: globalDrawer
 
@@ -217,29 +222,43 @@ Kirigami.ApplicationWindow {
                 globalDrawer.actions = actions
             }
 
+            function triggerPage(pageId, pageName) {
+                if (!pageId && !pageName) {
+                    return false
+                }
+                if (pageId) {
+                    pageName = "" // if both are given, pageId takes precedence
+                }
+
+                for (let i = 0; i < pagesInstantiator.count; ++i) {
+                    const pageAction = pagesInstantiator.objectAt(i) as Page.EditablePageAction
+                    if (pageAction.fileName === pageId) {
+                        pageAction.trigger()
+                        return true
+                    }
+                    if (pageAction.text === pageName) {
+                        pageAction.trigger()
+                        return true
+                    }
+                }
+                return false
+            }
+
             Component.onCompleted: {
-                let commandLinePage = null;
-                let startPage = null;
+                if (pagesInstantiator.triggerPage(CommandLineArguments.pageId, CommandLineArguments.pageName)) {
+                    return
+                }
+
                 for (let i = 0; i < pagesInstantiator.count; ++i) {
                     const pageAction = pagesInstantiator.objectAt(i) as Page.EditablePageAction;
 
-                    if (CommandLineArguments.pageId && pageAction.fileName === CommandLineArguments.pageId) {
-                        commandLinePage = pageAction;
-                        break;
-                    } else if (CommandLineArguments.pageName && pageAction.text === CommandLineArguments.pageName) {
-                        commandLinePage = pageAction;
-                        break;
-                    } else if (Page.Configuration.startPage === pageAction.fileName) {
-                        startPage = pageAction;
+                    if (Page.Configuration.startPage === pageAction.fileName) {
+                        pageAction.trigger()
+                        return
                     } else if (!Page.Configuration.startPage && Page.Configuration.lastVisitedPage === pageAction.fileName) {
-                        startPage = pageAction;
+                        pageAction.trigger()
+                        return
                     }
-                }
-
-                if (commandLinePage) {
-                    commandLinePage.trigger();
-                } else if (startPage) {
-                    startPage.trigger();
                 }
             }
         }

@@ -13,6 +13,8 @@
 
 #include <KAboutData>
 
+#include <optional>
+
 class CommandLineArguments : public QObject
 {
     Q_OBJECT
@@ -22,16 +24,21 @@ class CommandLineArguments : public QObject
     QML_SINGLETON
 
 public:
+    struct Data {
+        QString pageId;
+        QString pageName;
+    };
+
     explicit CommandLineArguments(QObject *parent = nullptr);
 
     QString pageId() const;
     QString pageName() const;
 
-    static void setCommandLineParser(std::shared_ptr<QCommandLineParser> parser);
+    static const Data &data();
+    static void initFrom(QCommandLineParser *parser);
+
+    static Data parsedDataFrom(QCommandLineParser *parser);
 
 private:
-    QString m_pageId;
-    QString m_pageName;
-
-    inline static std::shared_ptr<QCommandLineParser> s_commandLineParser;
+    inline static std::optional<Data> s_data;
 };

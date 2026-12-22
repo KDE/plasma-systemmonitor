@@ -85,13 +85,13 @@ int main(int argc, char **argv)
 
     KDBusService service(KDBusService::Unique);
 
-    auto parser = std::make_shared<QCommandLineParser>();
+    auto parser = std::make_unique<QCommandLineParser>();
     aboutData.setupCommandLine(parser.get());
     parser->addOption({QStringLiteral("page-id"), QStringLiteral("Start with the specified page ID shown"), QStringLiteral("page-id")});
     parser->addOption({QStringLiteral("page-name"), QStringLiteral("Start with the specified page name shown"), QStringLiteral("page-name")});
     parser->process(app);
     aboutData.processCommandLine(parser.get());
-    CommandLineArguments::setCommandLineParser(parser);
+    CommandLineArguments::initFrom(parser.get());
 
     auto sessionManager = new SessionManager(&app);
 
@@ -99,11 +99,18 @@ int main(int argc, char **argv)
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
     engine.loadFromModule("org.kde.systemmonitor", "Main");
 
-    QObject::connect(&service, &KDBusService::activateRequested, &engine, []() {
+    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&parser](const QStringList &arguments) {
+        parser->parse(arguments);
+        auto parsedData = CommandLineArguments::parsedDataFrom(parser.get());
+
         if (!qApp->topLevelWindows().isEmpty()) {
             QWindow *win = qApp->topLevelWindows().first();
             KWindowSystem::updateStartupId(win);
             KWindowSystem::activateWindow(win);
+
+            if (!parsedData.pageId.isEmpty() || !parsedData.pageName.isEmpty()) {
+                QMetaObject::invokeMethod(win, "pageRequested", Qt::DirectConnection, parsedData.pageId, parsedData.pageName);
+            }
         }
     });
     // QDBusConnectionInterface::StartService is blocking so we do it manually
