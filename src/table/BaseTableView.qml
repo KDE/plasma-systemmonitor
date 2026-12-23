@@ -17,6 +17,9 @@ import org.kde.ksysguard.table as Table
 FocusScope {
     id: root
 
+    // Tab between controls; use arrow keys within the table.
+    activeFocusOnTab: true
+
     property var model
     property alias view: tableView
     property alias delegate: tableView.delegate
@@ -79,6 +82,7 @@ FocusScope {
 
     ScrollView {
         id: scrollView
+        focus: true
         anchors.fill: parent
         anchors.topMargin: heading.height
 
@@ -127,7 +131,8 @@ FocusScope {
                 }
             }
 
-            activeFocusOnTab: true
+            focus: true
+            activeFocusOnTab: false
 
             Keys.onPressed: event => {
                 if (event.key == Qt.Key_Control || event.key == Qt.Key_Shift) {
