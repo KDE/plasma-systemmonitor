@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-systemmonitor package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-systemmonitor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-03 00:57+0000\n"
-"PO-Revision-Date: 2026-08-15 23:30+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -40,7 +41,7 @@ msgstr "Pēc noklusējuma rādīt:"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Own processes"
-msgstr "Paša procesus"
+msgstr "Savus procesus"
 
 #: src/faces/processtable/contents/ui/Config.qml:45
 #, kde-format
@@ -94,7 +95,7 @@ msgstr "Parādīt: %1"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Own Processes"
-msgstr "Paša procesus"
+msgstr "Savus procesus"
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:99
 #, kde-format
@@ -136,7 +137,7 @@ msgstr "Noteikt afinitāti…"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Send Signal"
-msgstr "Nosūtīt signālu"
+msgstr "Sūtīt signālu"
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:261
 #, kde-format
@@ -255,22 +256,22 @@ msgid "Forcibly end (SIGKILL) this process? Unsaved work may be lost."
 msgid_plural ""
 "Forcibly end (SIGKILL) these %1 processes? Unsaved work may be lost."
 msgstr[0] ""
-"Vai piespiedu izbeigt (SIGKILL) šo %1 procesu? Varat zaudēt visu nesaglabāto "
-"darbu."
+"Vai piespiedu izbeigt (SIGKILL) šo %1 procesu? Nesaglabātais darbs var tikt "
+"zaudēts."
 msgstr[1] ""
-"Vai piespiedu izbeigt (SIGKILL) šos %1 procesus? Varat zaudēt visu "
-"nesaglabāto darbu."
+"Vai piespiedu izbeigt (SIGKILL) šos %1 procesus? Nesaglabātais darbs var "
+"tikt zaudēts."
 msgstr[2] ""
-"Vai piespiedu izbeigt (SIGKILL) šos %1 procesus? Varat zaudēt visu "
-"nesaglabāto darbu."
+"Vai piespiedu izbeigt (SIGKILL) šos %1 procesus? Nesaglabātais darbs var "
+"tikt zaudēts."
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:344
 #, kde-format
 msgid "End this process? Unsaved work may be lost."
 msgid_plural "End these %1 processes? Unsaved work may be lost."
-msgstr[0] "Vai izbeigt šo %1 procesu? Varat zaudēt visu nesaglabāto darbu."
-msgstr[1] "Vai izbeigt šos %1 procesus? Varat zaudēt visu nesaglabāto darbu."
-msgstr[2] "Vai izbeigt šos %1 procesus? Varat zaudēt visu nesaglabāto darbu."
+msgstr[0] "Vai izbeigt šo %1 procesu? Nesaglabātais darbs var tikt zaudēts."
+msgstr[1] "Vai izbeigt šos %1 procesus? Nesaglabātais darbs var tikt zaudēts."
+msgstr[2] "Vai izbeigt šos %1 procesus? Nesaglabātais darbs var tikt zaudēts."
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:356
 #, kde-format
@@ -282,16 +283,16 @@ msgstr "Procesa ID %1, pieder lietotājam %2"
 #, kde-format
 msgctxt "@label %1 is the process name, %2 is the process id"
 msgid "Allow “%1” (Process ID %2) to run on:"
-msgstr ""
+msgstr "Atļaut „%1“ (procesa ID %2) darboties uz:"
 
 #: src/faces/processtable/contents/ui/FullRepresentation.qml:425
 #, kde-format
 msgctxt "@label"
 msgid "Allow %1 process to run on:"
 msgid_plural "Allow %1 processes to run on:"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Atļaut %1 procesam darboties uz:"
+msgstr[1] "Atļaut %1 procesiem darboties uz:"
+msgstr[2] "Atļaut %1 procesiem darboties uz:"
 
 #~ msgctxt "@action"
 #~ msgid "Configure columns…"
