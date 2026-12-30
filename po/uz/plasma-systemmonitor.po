@@ -726,7 +726,7 @@ msgstr "Maksimal"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Try to use as much height as possible."
-msgstr "Iloji boriça köproq balandlikdan foydalanişga harakat qiling."
+msgstr "Iloji borinça köproq balandlikdan foydalanişga harakat qiling."
 
 #: src/page/RowControl.qml:167
 #, kde-format
